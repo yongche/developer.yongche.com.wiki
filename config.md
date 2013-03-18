@@ -4,7 +4,9 @@
 
 ### 获得配置信息(Get Config)
 
-`GET /v2/config`
+```
+GET /v2/config
+```
 
 参数
 
