@@ -3,7 +3,7 @@
 * [请求用户授权Token](oauth2#oauth-authorize)
 * [获取授权后的Access Token](oauth2#access-token)
 
-### 请求用户授权Token(oauth/authorize)
+### 请求用户授权(oauth/authorize)
 
 ```
 GET /v2/oauth/authorize
