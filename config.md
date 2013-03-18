@@ -1,8 +1,8 @@
 ## 配置相关API
 
-* 获得配置信息
+* [获得配置信息](get-config)
 
-### 获得配置信息/v2/config
+### 获得配置信息(get config)
 
 `GET /v2/config`
 
