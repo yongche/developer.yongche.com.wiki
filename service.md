@@ -8,8 +8,9 @@
 
 状态
 
-|code|tet|
-|asdfads|asdf|
+|code|状态|asdfasd
+----|----|----
+|asdfads|asdf| |
 
 1、	code：状态
 200：正确返回     400：发生错误
