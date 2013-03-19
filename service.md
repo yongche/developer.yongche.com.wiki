@@ -2,8 +2,11 @@
 
 * 可用服务
 * 查询车辆信息
+1、	code：状态
+200：正确返回     400：发生错误
+2、carType : 数组，此种产品各种车型的价格
 
-		
+时租产品：         		
 car_type_id  	车型id	
 name	车型名字	
 Brand	该车型的车辆类型	
@@ -13,8 +16,18 @@ min_time_length	最小起租时长
 fee_per_kilometer	每公里钱数	
 fee_per_hour	每小时钱数	
 		
-		
-		
+定价产品：		
+car_type_id  	车型id	
+name	车型名字	
+Brand	该车型的车辆类型	
+person_number	可乘人数	
+min_response_time	最小响应时长	
+min_time_length	最小起租时长	
+fee_per_kilometer	每公里钱数	
+fee_per_hour	每小时钱数	
+fee	固定价格产品固定费用	
+time_length	定价产品免费时长	
+distance	固定价格产品包含里程(单位：米)	
 
 * 查询单独一辆车的信息
 
