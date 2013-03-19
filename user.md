@@ -8,16 +8,18 @@
 GET /v2/user/exists
 ```
 
-参数
+输入参数
 
-* phone_md5: 手机号的md5
+|phone_md5| 手机号的md5|
+----|----
 
 返回结果
 
 ```
 {
-    'code' : 200,
-    'result' : 'true'
+    "code" : 200,
+    "msg" : "ok",
+    "result" : "true"
 }
 ```
 
