@@ -10,6 +10,12 @@
 GET /v2/service
 ```
 
+### 服务价格(service)
+
+```
+GET /v2/price/city
+```
+
 返回数据
 
 ```
