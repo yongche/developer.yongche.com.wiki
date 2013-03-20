@@ -1,3 +1,5 @@
+# 配置相关API
+
 * [获得配置信息](config#get-config)
 
 ## 获得配置信息(Get Config)
