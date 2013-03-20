@@ -18,6 +18,27 @@
 
 ## 应用场景
 
+开发者需要根据各自的应用场景，选择适用的OAuth2.0授权流程：
+
+### 需要用户授权时
+
+1. 引导需要授权的用户到如下地址
+```
+https://open.yongche.com/v2/oauth/authorize?client_id=YOUR_CLIENT_ID&response_type=code&redirect_uri=YOUR_REGISTERED_REDIRECT_URI
+```
+1. 如果用户同意授权,页面跳转至 YOUR_REGISTERED_REDIRECT_URI/?code=CODE
+1. 换取Access Token，调用[oauth/access_token接口](oauth2#access-token)，获得access_token
+```
+{ "access_token":"SlAV32hkKG", "remind_in ":3600, "expires_in":3600 }
+```
+1. 使用获得的OAuth2.0 Access Token调用API
+
+
+### 不需要用户授权时
+
+1. 调用[oauth/access_token接口](oauth2#access-token)，获得access_token
+1. 带上access_token参数访问对应的API
+
 ## 使用OAuth2.0调用API
 
 使用OAuth2.0调用API接口的方式：
