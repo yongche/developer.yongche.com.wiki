@@ -1,6 +1,7 @@
 # 服务和车辆接口
 
 * [可用服务](service#service)
+* [服务价格](service#price-for-service)
 * [查询车辆信息](service#car)
 * [查询单独一辆车的信息](service#single-car)
 
@@ -10,7 +11,9 @@
 GET /v2/service
 ```
 
-### 服务价格(price city)
+返回数据
+
+### 服务价格(price for service)
 
 ```
 GET /v2/price/city
