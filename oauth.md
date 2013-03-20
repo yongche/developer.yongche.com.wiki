@@ -36,8 +36,10 @@ https://open.yongche.com/v2/oauth/authorize?client_id=YOUR_CLIENT_ID&response_ty
 
 ### 不需要用户授权时
 
-1. 调用[oauth/access_token接口](oauth2#access-token)，获得access_token
-1. 带上access_token参数访问对应的API
+1. 换取Access Token，调用[oauth/access_token接口](oauth2#access-token)，获得access_token
+```
+{ "access_token":"SlAV32hkKG", "remind_in ":3600, "expires_in":3600 }
+1. 使用获得的OAuth2.0 Access Token调用API
 
 ## 使用OAuth2.0调用API
 
