@@ -2,7 +2,8 @@
 
 * [获得配置信息](config#get-config)
 
-### 获得配置信息(Get Config)
+获得配置信息(Get Config)
+==========
 
 ```
 GET /v2/config
