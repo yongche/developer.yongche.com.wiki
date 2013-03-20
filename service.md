@@ -15,6 +15,20 @@ GET /v2/service
 
 ```
 {
+       "code":200,
+       "msg":"OK",
+       "bj":{
+                "short":"bj",
+                "en":"beijing",
+                "name":"北京",
+                "product_list":{
+                                    "7":"接机",
+                                    "8":"送机",
+                                    "1":"时租",
+                                    "11":"半日租",
+                                    "12":"日租"
+                                }
+          }
 }
 ```
 
@@ -36,11 +50,11 @@ GET /v2/price/city
        "code":200,
        "msg":"OK",
        "city":"bj",
-       "product":"\u63a5\u673a",
+       "product":"接机",
        "carType":{"1":
                      {
                             "car_type_id":1,
-                            "name":"\u7ecf\u6d4e\u8f66\u578b",
+                            "name":"经济车型",
                             "brand":"伊兰特,速腾,科鲁兹,本田风范",
                             "person_number":"4"
                             "min_response_time":1,
@@ -74,8 +88,7 @@ car_type_id  	车型id
 name	车型名字	
 Brand	该车型的车辆类型	
 person_number	可乘人数	
-min_response_time	最小响应时长	
-min_time_length	最小起租时长	
+min_response_time	最小响应时长		
 fee_per_kilometer	每公里钱数	
 fee_per_hour	每小时钱数	
 fee	固定价格产品固定费用	
