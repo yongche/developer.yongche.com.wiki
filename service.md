@@ -5,8 +5,7 @@
 * [查询车辆信息](service#car)
 * [查询单独一辆车的信息](service#single-car)
 
-可用服务(service)
-===============
+## 可用服务(service)
 
 ```
 GET /v2/service
@@ -14,8 +13,12 @@ GET /v2/service
 
 返回数据
 
-服务价格(price for service)
-===============
+```
+{
+}
+```
+
+## 服务价格(price for service)
 
 ```
 GET /v2/price/city
@@ -56,8 +59,7 @@ distance	固定价格产品包含里程(单位：米)
 
 
 
-查询车辆信息(car)
-===============
+## 查询车辆信息(car)
 
 ```
 GET /v2/car
@@ -69,8 +71,7 @@ GET /v2/car
 {}
 ```
 
-查询单独一辆车的信息(single car)
-===============
+## 查询单独一辆车的信息(single car)
 
 ```
 GET /v2/car/:car_id
