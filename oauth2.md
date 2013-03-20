@@ -1,4 +1,5 @@
-# OAUTH2相关API
+OAUTH2相关API
+===============
 
 * [请求用户授权Token](oauth2#authorize)
 * [获取授权后的Access Token](oauth2#access-token)
@@ -20,7 +21,7 @@ GET /v2/oauth/authorize
 }
 ```
 
-### 获取授权后的Access Token
+## 获取授权后的Access Token
 
 ```
 POST /v2/oauth/access_token
