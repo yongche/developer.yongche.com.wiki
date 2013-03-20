@@ -24,7 +24,39 @@ GET /v2/service
 GET /v2/price/city
 ```
 
+输入参数
+
+|type| 产品类型|
+----|----
+
 返回数据
+
+```
+{
+       "code":200,
+       "msg":"OK",
+       "city":"bj",
+       "product":"\u63a5\u673a",
+       "carType":{"1":
+                     {
+                            "car_type_id":1,
+                            "name":"\u7ecf\u6d4e\u8f66\u578b",
+                            "brand":"伊兰特,速腾,科鲁兹,本田风范",
+                            "person_number":"4"
+                            "min_response_time":1,
+                            "fee":168,
+                            "time_length":1,
+                            "distance":40,
+                            "fee_per_hour":30,
+                            "fee_per_kilometer":3
+                   },
+                   ...
+                  }
+
+}
+```
+
+返回数据字段说明
 
 ```
 时租产品：         		
