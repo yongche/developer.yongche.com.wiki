@@ -1,4 +1,3 @@
-oauth
 
 ## OAuth2.0概述
 
@@ -6,7 +5,12 @@ oauth
 
 简单的说就是部分公共信息例如车型，服务价格的只读API，不需要用户的授权；涉及写操作的则无一例外需要获得用户的授权。
 
-关于OAuth2.0协议授权流程查看[OAuth2.0授权流程](http://www.sinaimg.cn/blog/developer/wiki/oAuth2_01.gif)，其中Client指第三方应用，Resource Owner指用户，Authorization Server是我们的授权服务器，Resource Server是API服务器。
+关于OAuth2.0协议授权流程查看[OAuth2.0授权流程](http://www.sinaimg.cn/blog/developer/wiki/oAuth2_01.gif)，其中
+
+* Client: 指第三方应用
+* Resource Owner指用户
+* Authorization Server是我们的授权服务器
+* Resource Server是API服务器
 
 开发者可以先浏览OAuth2.0的接口文档，熟悉OAuth2的接口及参数的含义，然后我们根据应用场景各自说明如何使用OAuth2.0。
 
