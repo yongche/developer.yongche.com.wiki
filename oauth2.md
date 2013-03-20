@@ -46,8 +46,8 @@ POST /v2/oauth/access_token
 
 ```
 $params = array(                                                                  
-    "client_id"     =>"test",
-    "client_secret" =>"test",
+    "client_id"     => "test",
+    "client_secret" => "test",
     "grant_type"    => "client_credentials",
 );
 ```
