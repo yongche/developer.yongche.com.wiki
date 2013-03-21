@@ -23,3 +23,8 @@ GET /v2/user/exists
 }
 ```
 
+字段说明
+
+|字段|说明|
+----|----
+|result|查询结果，true表示已注册，false表示未注册|
