@@ -43,8 +43,11 @@ POST /v2/order
 
 
 |city| 城市|
+----|----
 |type| 产品类型|
+----|----
 |car_type_id| 车型|
+----|----
 |city| 城市|
 |start_position|出发地点|
 |expect_start_longitude|出发地点经度|
