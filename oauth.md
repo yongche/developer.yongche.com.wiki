@@ -35,9 +35,16 @@ https://open.yongche.com/v2/oauth/authorize?client_id=YOUR_CLIENT_ID&response_ty
 
 ### 不需要用户授权时
 
+#### 服务器与服务器之间通讯或开发者调试时
+
 1. 使用Basic Auth方式调用API即可，也就是把AppId和AppSecret放进去
 
 __注意这种方式仅限于服务器与服务器之间通讯的场景，不要把AppSecret暴露给用户。__
+
+#### 手机客户端或者javascript客户端
+
+1. 换取Access Token，调用[oauth/access_token接口](oauth2#access-token)，获得access_token，注意grant_type为client_credentials
+1. 使用获得的OAuth2.0 Access Token调用API
 
 ## 使用OAuth2.0调用API
 
