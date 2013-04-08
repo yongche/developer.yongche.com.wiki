@@ -77,6 +77,7 @@ POST /v2/order
 |expect_end_latitude|目的地点纬度||
 |passenger_name|乘车人姓名||
 |passenger_phone|乘车人电话||
+|corporate|结算的企业账户||
 |invoice|是否需要发票||
 |receipt_title|发票抬头||
 |receipt_content|发票内容||
