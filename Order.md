@@ -83,6 +83,7 @@ POST /v2/order
 |receipt_content|发票内容||
 |address|发票邮寄地址||
 |postcode|邮政编码||
+|smsType|是否给乘车人短信|1：发短信  0：不发短信|
 
 
 返回数据
