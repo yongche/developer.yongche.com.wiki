@@ -48,7 +48,9 @@ POST /v2/oauth/access_token
 $params = array(                                                                  
     "client_id"     => "test",
     "client_secret" => "test",
-    "grant_type"    => "client_credentials",
+    "grant_type"    => "authorization_code",
+    "code"          => "thisiscode",
+    "redirect_url"  => "http://redirect-url",
 );
 ```
 
