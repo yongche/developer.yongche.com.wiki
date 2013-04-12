@@ -259,7 +259,10 @@ GET /v2/order/calculate/order_id
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该订单信息| |
-|fixed_fee|固定价格产品服务费||
+|fixed_fee|固定价格产品服务费|单位:元(固定价格产品专用)|
+|fee_per_hour|时租单价|单位:元/小时(时租产品专用)|
+|time_length|用车时长|单位:小时(时租产品专用)|
+|time_fee|时租费|单位:元(时租产品专用)|
 |parking_amount|停车费||
 |highway_amount|高速费||
 |kongshi_distance|空驶距离|单位:公里| 
