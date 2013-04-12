@@ -63,7 +63,6 @@ POST /v2/order
 |city| 城市||
 |type| 产品类型||
 |aircode|机场三字码|接送机必填|
-|flight_number|航班号||
 |car_type_id| 车型||
 |start_position|出发地点||
 |expect_start_longitude|出发地点经度||
@@ -92,7 +91,6 @@ POST /v2/order
             'city'=>'bj',
             'type' => 7,
             'aircode'=>'PEK', //接送机必填
-            'flight_number' => 'cz5131',
             'car_type_id' => 2,
             'start_position' => '翠微中里',
             'expect_start_latitude' => '39.955538',
@@ -111,7 +109,7 @@ POST /v2/order
             'address' => '3333333',
             'postcode' => '100076',
             'access_token' => 'rFV7pNv5n11MCpi9mNKnfjop4r0cYQpXSr9SUobU',
-            'smsType' => 1,       //给乘车人发短信
+            'sms_type' => 1,       //给乘车人发短信
             'order_source' => '7801',
             );  
 
@@ -123,6 +121,9 @@ POST /v2/order
 {
     "code":200,
     "msg":"创建成功",
+    "result":{
+               'order_id':'11111111'
+             }
 
 }
 
@@ -133,6 +134,7 @@ POST /v2/order
 |字段|含义| 说明
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
+|order_id|订单号||
 
 
 ## 取消订单(order)
