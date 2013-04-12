@@ -84,7 +84,38 @@ POST /v2/order
 |smsType|是否给乘车人短信|1：发短信  0：不发短信|
 |order_source|订单来源||
 
+#### 输入参数举例
 
+```
+
+    $params = array(
+            'city'=>'bj',
+            'type' => 7,
+            'aircode'=>'PEK', //接送机必填
+            'flight_number' => 'cz5131',
+            'car_type_id' => 2,
+            'start_position' => '翠微中里',
+            'expect_start_latitude' => '39.955538',
+            'expect_start_longitude' => '116.458637',
+            'time' => '2013-04-19 11:22:33',
+            'rent_time' => 2,
+            'end_position' => '总部基地',
+            'expect_end_latitude' => '39.911093',
+            'expect_end_longitude' => '116.373055',
+            'passenger_name' => 'test',
+            'passenger_phone' => '13811865049',
+            //'corporate' => 897,
+            'invoice' => 1,
+            'receipt_title' => '111111111',
+            'receipt_content' => '22222222',
+            'address' => '3333333',
+            'postcode' => '100076',
+            'access_token' => 'rFV7pNv5n11MCpi9mNKnfjop4r0cYQpXSr9SUobU',
+            'smsType' => 1,       //给乘车人发短信
+            'order_source' => '7801',
+            );  
+
+```
 返回数据
 
 ```
