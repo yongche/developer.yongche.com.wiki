@@ -259,6 +259,17 @@ GET /v2/order/calculate/order_id
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该订单信息| |
+|fixed_fee|固定价格产品服务费||
+|parking_amount|停车费||
+|highway_amount|高速费||
+|kongshi_distance|空驶距离|单位:公里| 
+|kongshi_distance_danjia|空驶单价|单位:元/公里|
+|kongshi_fee|空驶费 ||
+|origin_amount|订单原始金额||
+|coupon_facevalue|优惠金额||
+|order_amount|应付金额||
+|deposit|已付金额||
+|pay_amount|未付金额||
 
 
 
