@@ -68,10 +68,8 @@ POST /v2/order
 |start_position|出发地点||
 |expect_start_longitude|出发地点经度||
 |expect_start_latitude|出发地点纬度||
-|the_date|出发时间||
-|the_hour|出发时间||
-|the_minute|出发时间||
-|rent_time|使用时长||
+|time|出发时间||
+|rent_time|使用时长|单位：小时|
 |end_position|目的地点||
 |expect_end_longitude|目的地点经度||
 |expect_end_latitude|目的地点纬度||
@@ -84,6 +82,7 @@ POST /v2/order
 |address|发票邮寄地址||
 |postcode|邮政编码||
 |smsType|是否给乘车人短信|1：发短信  0：不发短信|
+|order_source|订单来源||
 
 
 返回数据
