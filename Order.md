@@ -99,31 +99,30 @@ POST /v2/order
 
 输入参数
 
-
-|名称| 含义| 说明|
-----|----|----|
-|city| 城市||
-|type| 产品类型||
-|aircode|机场三字码|接送机必填|
-|car_type_id| 车型||
-|start_position|出发地点||
-|expect_start_longitude|出发地点经度||
-|expect_start_latitude|出发地点纬度||
-|time|出发时间||
-|rent_time|使用时长|单位：小时|
-|end_position|目的地点||
-|expect_end_longitude|目的地点经度||
-|expect_end_latitude|目的地点纬度||
-|passenger_name|乘车人姓名||
-|passenger_phone|乘车人电话||
-|corporate|结算的企业账户||
-|invoice|是否需要发票||
-|receipt_title|发票抬头||
-|receipt_content|发票内容||
-|address|发票邮寄地址||
-|postcode|邮政编码||
-|smsType|是否给乘车人短信|1：发短信  0：不发短信|
-|order_source|订单来源||
+|名称| 含义| 说明|举例| 
+----|----|----|----| 
+|city| 城市||bj| 
+|type| 产品类型||7| 
+|aircode|机场三字码|接送机必填|PEK| 
+|car_type_id| 车型||2| 
+|start_position|出发地点||总部基地| 
+|expect_start_longitude|出发地点经度||39.955538| 
+|expect_start_latitude|出发地点纬度||116.458637| 
+|time|出发时间||2013-04-19 11:22:33| 
+|rent_time|使用时长|单位：小时|2| 
+|end_position|目的地点||总部基地| 
+|expect_end_longitude|目的地点经度||39.911093| 
+|expect_end_latitude|目的地点纬度||116.373055| 
+|passenger_name|乘车人姓名||test| 
+|passenger_phone|乘车人电话||111111111| 
+|corporate|结算的企业账户||111| 
+|invoice|是否需要发票||1| 
+|receipt_title|发票抬头||**有限公司| 
+|receipt_content|发票内容||打车费| 
+|address|发票邮寄地址||总部基地| 
+|postcode|邮政编码||100000| 
+|smsType|是否给乘车人短信|1：发短信  0：不发短信|1| 
+|order_source|订单来源||7801| 
 
 #### 输入参数举例
 
@@ -134,7 +133,7 @@ POST /v2/order
             'type' => 7,
             'aircode'=>'PEK', //接送机必填
             'car_type_id' => 2,
-            'start_position' => '翠微中里',
+            'start_position' => '颐和园',
             'expect_start_latitude' => '39.955538',
             'expect_start_longitude' => '116.458637',
             'time' => '2013-04-19 11:22:33',
@@ -143,13 +142,13 @@ POST /v2/order
             'expect_end_latitude' => '39.911093',
             'expect_end_longitude' => '116.373055',
             'passenger_name' => 'test',
-            'passenger_phone' => '13811865049',
+            'passenger_phone' => '111111111',
             //'corporate' => 897,
             'invoice' => 1,
             'receipt_title' => '111111111',
             'receipt_content' => '22222222',
             'address' => '3333333',
-            'postcode' => '100076',
+            'postcode' => '100000',
             'sms_type' => 1,       //给乘车人发短信
             'order_source' => '7801',
             );  
