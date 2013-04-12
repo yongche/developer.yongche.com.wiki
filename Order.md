@@ -108,7 +108,6 @@ POST /v2/order
             'receipt_content' => '22222222',
             'address' => '3333333',
             'postcode' => '100076',
-            'access_token' => 'rFV7pNv5n11MCpi9mNKnfjop4r0cYQpXSr9SUobU',
             'sms_type' => 1,       //给乘车人发短信
             'order_source' => '7801',
             );  
