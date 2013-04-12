@@ -1,12 +1,12 @@
 # 获得订单列表
 
-* [获得订单列表](order#order)
-* [获得单一订单信息](order#order)
-* [创建订单](order#order)
-* [取消订单](order#order)
+* [获得订单列表](order#list)
+* [获得单一订单信息](order#row)
+* [创建订单](order#create)
+* [取消订单](order#delete)
 * [查询单一订单费用](order#calculate)
 
-## 获得订单列表(order)
+## 获得订单列表(list)
 
 ```
 GET /v2/order
@@ -49,7 +49,7 @@ GET /v2/order
 |result|数组，该用户订单列表| |
 
 
-## 获得单一订单信息(order_row)
+## 获得单一订单信息(row)
 
 ```
 GET /v2/order/order_id
@@ -91,7 +91,7 @@ GET /v2/order/order_id
 |result|数组，该订单信息| |
 
 
-## 创建订单(order)
+## 创建订单(create)
 
 ```
 POST /v2/order
@@ -178,7 +178,7 @@ POST /v2/order
 |order_id|订单号||
 
 
-## 取消订单(order)
+## 取消订单(delete)
 
 ```
 DELETE /v2/order/123
@@ -211,6 +211,54 @@ DELETE /v2/order/123
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|info:是否收取取消费用| |
+
+
+## 获得订单计费信息(calculate)
+
+```
+GET /v2/order/calculate/order_id
+```
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|order_id| 订单号||
+
+
+返回数据
+
+```
+
+{
+    "code":200,
+    "msg":"OK",
+    "result":
+             {"order_id":200129059,
+              "city":"北京",
+              "fixed_fee":"15.8",
+              "parking_amount":"1"
+              "highway_amount":     "1.00"
+              "kongshi_distance":"15"
+              "kongshi_distance_danjia":     "0.4"
+              "kongshi_fee":     "6" 
+              "origin_amount":     "23.8"
+              "coupon_facevalue":     "-0.2"
+              "order_amount":     "24"
+              "deposit":16
+              "pay_amount":     "8.30"
+              ...
+              }
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|result|数组，该订单信息| |
 
 
 
