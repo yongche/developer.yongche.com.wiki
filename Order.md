@@ -1,8 +1,8 @@
 # 获得订单列表
 
 * [获得订单列表](order#order)
-* [创建订单](order#order)
 * [获得单一订单信息](order#order)
+* [创建订单](order#order)
 * [取消订单](order#order)
 * [查询单一订单费用](order#calculate)
 
@@ -47,6 +47,48 @@ GET /v2/order
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该用户订单列表| |
+
+
+## 获得单一订单信息(order_row)
+
+```
+GET /v2/order/order_id
+```
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|order_id| 订单号||
+
+
+返回数据
+
+```
+
+{
+    "code":200,
+    "msg":"OK",
+    "result":
+             {"order_id":200129059,
+              "city":"北京",
+              "total_amount":"80.00",
+              "start_position":"总部基地",
+              "end_position":"中关村",
+              "msg":"",
+              "status":2
+              ...
+              }
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|result|数组，该订单信息| |
 
 
 ## 创建订单(order)
@@ -169,4 +211,6 @@ DELETE /v2/order/123
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|info:是否收取取消费用| |
+
+
 
