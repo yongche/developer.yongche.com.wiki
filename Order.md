@@ -180,13 +180,14 @@ POST /v2/order
 ## 取消订单(delete)
 
 ```
-DELETE /v2/order/123
+DELETE /v2/order/:order_id
 ```
 
 输入参数
 
 |名称| 含义|
 ----|----|----
+|order_id| 订单号|
 |reason_id| 取消理由id|
 |other_reason| 其他理由|
 
@@ -215,7 +216,7 @@ DELETE /v2/order/123
 ## 获得订单计费信息(calculate)
 
 ```
-GET /v2/order/calculate/order_id
+GET /v2/order/calculate/:order_id
 ```
 
 输入参数
@@ -272,6 +273,4 @@ GET /v2/order/calculate/order_id
 |order_amount|应付金额||
 |deposit|已付金额||
 |pay_amount|未付金额||
-
-
 
