@@ -4,7 +4,7 @@
 * [服务价格](service#price-for-service)
 * [查询车辆信息](service#car)
 * [查询单独一辆车的信息](service#single-car)
-获得电子围栏、空驶费(service#fence)
+* [获得电子围栏、空驶费](service#fence)
 
 ## 可用服务(service)
 
