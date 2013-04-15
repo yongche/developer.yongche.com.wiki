@@ -35,13 +35,14 @@ GET /v2/service
 ## 服务价格(price for service)
 
 ```
-GET /v2/price/city
+GET /v2/price/:city
 ```
 
 输入参数
 
-|type| 产品类型|
+|city| 城市|例如bj|
 ----|----
+|type| 产品类型||
 
 返回数据
 
