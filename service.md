@@ -4,6 +4,7 @@
 * [服务价格](service#price-for-service)
 * [查询车辆信息](service#car)
 * [查询单独一辆车的信息](service#single-car)
+获得电子围栏、空驶费(service#fence)
 
 ## 可用服务(service)
 
@@ -129,3 +130,58 @@ GET /v2/car/:car_id
 ```
 {}
 ```
+
+## 获得电子围栏、空驶费(fence)
+
+```
+GET /v2/fence
+```
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|car_type_id|车型id|  |
+|city|城市| |
+|type|产品类型||
+|longitude|经度||
+|latitude|纬度||
+|start_longitude|起点经度|没有请传null，而不是空字符串、0或者其他|
+|start_latitude|起点纬度|没有请传null，而不是空字符串、0或者其他|
+|end_longitude|终点经度|没有请传null，而不是空字符串、0或者其他|
+|end_latitude|终点纬度|没有请传null，而不是空字符串、0或者其他|
+
+
+返回数据
+
+```
+
+{
+code: 200,
+msg: "OK",
+city: "bj",
+result: {
+start_deadhead_distance: 43.786,
+start_deadhead_distance_fee: 175,
+end_deadhead_distance: 12224.232,
+end_deadhead_distance_fee: 48897,
+flag: 2,
+route_time: 5580
+}
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|result|数组，该用户订单列表| |
+|start_deadhead_distance|起点空驶距离|单位：公里|
+|start_deadhead_distance_fee|起点空驶费|单位：元|
+|end_deadhead_distance|终点空驶距离|单位：公里|
+|end_deadhead_distance_fee|终点空驶费|单位：元|
+|route_time|最近车辆到达时间|单位：秒|
+|flag|是否命中围栏| 0=>命中围栏,1=>取不到车辆,默认6小时,2=>取得车辆到达时间,3=>机场围栏|
+
