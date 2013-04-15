@@ -179,7 +179,7 @@ route_time: 5580
 |字段|含义| 说明|
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|数组，该用户订单列表| |
+|result|数组，返回信息| |
 |start_deadhead_distance|起点空驶距离|单位：公里|
 |start_deadhead_distance_fee|起点空驶费|单位：元|
 |end_deadhead_distance|终点空驶距离|单位：公里|
