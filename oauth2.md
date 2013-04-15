@@ -50,7 +50,7 @@ $params = array(
     "client_secret" => "test",
     "grant_type"    => "authorization_code",
     "code"          => "thisiscode",
-    "redirect_url"  => "http://redirect-url",
+    "redirect_uri"  => "http://redirect-uri",
 );
 ```
 
