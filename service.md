@@ -148,10 +148,10 @@ GET /v2/fence
 |type|产品类型||
 |longitude|经度||
 |latitude|纬度||
-|start_longitude|起点经度|没有请传null，而不是空字符串、0或者其他|
-|start_latitude|起点纬度|没有请传null，而不是空字符串、0或者其他|
-|end_longitude|终点经度|没有请传null，而不是空字符串、0或者其他|
-|end_latitude|终点纬度|没有请传null，而不是空字符串、0或者其他|
+|start_longitude|起点经度|没有请不要传该字段，不要传0、null、空字符串，下同|
+|start_latitude|起点纬度||
+|end_longitude|终点经度||
+|end_latitude|终点纬度||
 
 
 返回数据
