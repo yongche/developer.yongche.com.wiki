@@ -12,6 +12,10 @@
 GET /v2/order
 ```
 
+是否需要用户授权？
+
+是
+
 输入参数
 
 |名称| 含义|说明|
@@ -55,6 +59,10 @@ GET /v2/order
 GET /v2/order/order_id
 ```
 
+是否需要用户授权？
+
+是
+
 输入参数
 
 |名称| 含义|说明|
@@ -96,6 +104,10 @@ GET /v2/order/order_id
 ```
 POST /v2/order
 ```
+
+是否需要用户授权？
+
+是
 
 输入参数
 
@@ -183,6 +195,10 @@ POST /v2/order
 DELETE /v2/order/:order_id
 ```
 
+是否需要用户授权？
+
+是
+
 输入参数
 
 |名称| 含义|
@@ -218,6 +234,10 @@ DELETE /v2/order/:order_id
 ```
 GET /v2/order/calculate/:order_id
 ```
+
+是否需要用户授权？
+
+是
 
 输入参数
 
