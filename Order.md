@@ -223,6 +223,7 @@ DELETE /v2/order/:order_id
 |other_reason| 其他理由|非必填|
 
 取消原因reason_id说明
+
 |取消原因代码|含义|
 ----|----|----
 |59 |没有信用卡无法验证| 
