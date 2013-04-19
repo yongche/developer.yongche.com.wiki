@@ -139,7 +139,9 @@ GET /v2/car/:car_id
 GET /v2/fence
 ```
 
-作用：根据用户输入的经纬度，判断该点的电子围栏，最近车辆，同时获得空驶距离和空驶费
+作用：根据用户输入的经纬度(longitude，latitude），判断该点的电子围栏，最近车辆，
+     如果需要获得起点的空驶距离和空驶费,则传入start_longitude，start_latitude
+     如果需要获得终点的空驶距离和空驶费,则传入start_longitude，start_latitude和end_longitude，end_latitude
 
 输入参数
 
