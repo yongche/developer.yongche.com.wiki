@@ -271,6 +271,9 @@ GET /v2/order/calculate/:order_id
 |order_id| 订单号||
 
 
+
+#### 第一种情况：订单已经结束
+
 返回数据
 
 ```
@@ -298,7 +301,7 @@ GET /v2/order/calculate/:order_id
 
 ```
 
-#### 数据说明
+ 数据说明
 
 |字段|含义| 说明|
 ----|----|----
@@ -321,4 +324,38 @@ GET /v2/order/calculate/:order_id
 |order_amount|应付金额||
 |deposit|已付金额||
 |pay_amount|未付金额||
+
+
+####  第二种情况：订单已经取消
+
+返回数据
+
+```
+
+{
+code: 200,
+msg: "OK",
+result: {
+         order_id: "200134273",
+         city: "北京",
+         cancel_order_amount: "0",
+         cancel_deposit: 0,
+         cancel_pay_amount: "0.00",
+         cancel_change_amount: 0
+        }
+}
+
+```
+
+ 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|result|数组，该订单信息| |
+|cancel_order_amount|取消订单应付金额|
+|cancel_deposit|已付金额|
+|cancel_pay_amount|未付金额|
+|cancel_change_amount|退款金额|
+
 
