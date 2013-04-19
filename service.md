@@ -139,11 +139,13 @@ GET /v2/car/:car_id
 GET /v2/fence
 ```
 
+作用：根据用户输入的经纬度，判断该点的电子围栏，最近车辆，同时获得空驶距离和空驶费
+
 输入参数
 
 |名称| 含义|说明|
 ----|----|----
-|car_type_id|车型id|  |
+|car_type_id|车型id||
 |city|城市| |
 |type|产品类型||
 |longitude|经度||
@@ -163,12 +165,12 @@ code: 200,
 msg: "OK",
 city: "bj",
 result: {
+flag: 2,
+route_time: 5580,
 start_deadhead_distance: 43.786,
 start_deadhead_distance_fee: 175,
 end_deadhead_distance: 12224.232,
-end_deadhead_distance_fee: 48897,
-flag: 2,
-route_time: 5580
+end_deadhead_distance_fee: 48897
 }
 }
 
@@ -180,10 +182,10 @@ route_time: 5580
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，返回信息| |
+|flag|是否命中围栏| 0=>命中围栏,1=>取不到车辆,默认6小时,2=>取得车辆到达时间,3=>机场围栏|
+|route_time|最近车辆到达时间|单位：秒|
 |start_deadhead_distance|起点空驶距离|单位：公里|
 |start_deadhead_distance_fee|起点空驶费|单位：元|
 |end_deadhead_distance|终点空驶距离|单位：公里|
 |end_deadhead_distance_fee|终点空驶费|单位：元|
-|route_time|最近车辆到达时间|单位：秒|
-|flag|是否命中围栏| 0=>命中围栏,1=>取不到车辆,默认6小时,2=>取得车辆到达时间,3=>机场围栏|
 
