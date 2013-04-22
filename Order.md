@@ -142,13 +142,14 @@ POST /v2/order
 |expect_end_latitude|目的地点纬度||116.373055| 
 |passenger_name|乘车人姓名||test| 
 |passenger_phone|乘车人电话||111111111| 
+|passenger_number|乘车人数||| 
 |corporate|结算的企业账户||111| 
 |invoice|是否需要发票||1| 
 |receipt_title|发票抬头||**有限公司| 
 |receipt_content|发票内容||打车费| 
 |address|发票邮寄地址||总部基地| 
 |postcode|邮政编码||100000| 
-|smsType|是否给乘车人短信|1：发短信  0：不发短信|1| 
+|sms_type|是否给乘车人短信|1：发短信  0：不发短信|1| 
 |order_source|订单来源||7801| 
 
 #### 输入参数举例
