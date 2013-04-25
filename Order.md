@@ -151,7 +151,6 @@ POST /v2/order
 |postcode|邮政编码||100000| 
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|1| 
 |order_source|订单来源||7801| 
-|coupon|优惠券id||| 
 
 #### 输入参数举例
 
