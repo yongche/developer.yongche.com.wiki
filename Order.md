@@ -150,7 +150,6 @@ POST /v2/order
 |address|发票邮寄地址||总部基地| 
 |postcode|邮政编码||100000| 
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|1| 
-|order_source|订单来源||7801| 
 
 #### 输入参数举例
 
@@ -178,7 +177,6 @@ POST /v2/order
             'address' => '3333333',
             'postcode' => '100000',
             'sms_type' => 1,       //给乘车人发短信
-            'order_source' => '7801',
             );  
 
 ```
