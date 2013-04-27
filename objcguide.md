@@ -418,53 +418,6 @@ CFType类型应该永远遵守@dynamic的实现规则。
 
 因为CFType类型不能有reatin 属性特性，开发者必须自己维护。(下面不懂，原文In the rare case that you do actually want assignment it is better to make that completely clear by actually implementing the setter and getter and commenting why that is the case. )
 
-    对字符串使用拷贝特性 
-
-       NSString 类型的属性应该永远声明为带有copy attribute 
-
-        这点是因为NSString 的setters 永远使用copy 而不是retain 。
-
-      永远不要对CFType属性使用synthesize 
-
-        CFType类型应该永远遵守@dynamic的实现规则。
-
-        因为CFType类型不能有reatin 属性特性，开发者必须自己维护。(下面不懂，原文In the rare case that you do actually want assignment it is better to make that completely clear by actually implementing the setter and getter and commenting why that is the case. )
-
-      列出所有的实现指令 
-
-        为所有属性使用实现指令，即使默认是@dynamic
-
-        尽管@dynamic是默认的，显式的列出所有属性实现指令还是让类中的每个属性更加清楚。
-Java代码  
-// AVOID  
-@interface MyClass : NSObject  
-@property(readonly) NSString *name;  
-@end  
-  
-@implementation MyClass  
-.  
-.  
-.  
-- (NSString*)name {  
-  return @"foo";  
-}  
-@end  
-  
-// GOOD  
-@interface MyClass : NSObject  
-@property(readonly) NSString *name;  
-@end  
-  
-@implementation MyClass  
-@dynamic name;  
-.  
-.  
-.  
-- (NSString*)name {  
-  return @"foo";  
-}  
-@end  
-
 ### Cocoa模式 
 
 #### MVC模式 
