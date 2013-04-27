@@ -180,3 +180,53 @@ Cocoa是Mac OS X的主要应用框架，提供迅速开发各种功能的Mac OS 
     longKeyword:arg2
     evenLongerKeyword:arg3];
 ```
+
+#### @public 和 @private 
+
+权限控制符@public 和@private 缩进一个空格.
+
+类似C++的public,protected,private:
+
+```
+@interface MyClass : NSObject {
+ @public
+  ...
+ @private
+  ...
+}
+@end
+```
+
+#### 异常 
+
+不要 @throw Objective-C的异常
+
+### 命名 
+
+
+        命名规则对于维护代码来说是非常重要的。Objective-C方法名往往很长，不过这也有好处，读代码就像读散文(放屁),让很多注释变得毫无意义。
+
+        写纯Objective-C代码时，我们基本上遵守标准[Objective-C naming rules](http://developer.apple.com/mac/library/documentation/Cocoa/Conceptual/CodingGuidelines/CodingGuidelines.html) ，这些规则和C++的规则有很大的不同。比如Google的C++代码规范推荐变量名构词之间使用下划线隔开，而本文档推荐驼峰法，也是Objective-C社区的标准。
+
+        所有类，类别, 方法，以及变量如包括缩写，则缩写部分使用全大写的缩写([Initialisms](http://en.wikipedia.org/wiki/Initialism) )形式。这遵守Apple的标准，比如URL,TIFF以及EXIF。
+
+       当写Objective-C++代码时，情况就不是那么单一了。许多项目需要实现带一些Objective-C代码的跨平台的C++APIs或者连接后台的C++代码与前台的原生Cocoa代码.这会造成两种规范直接冲突。
+
+        我们的解决方法是根据方法/函数风格来决定。如果在@implementation 块，就使用Objective-C的命名规则；如果在C++的方法实现块，就使用C++的命名规则。避免了实体变量和本地变量在一个函数内命名规则冲突的情况，而这种情况是对可读性的极大损害。
+
+#### 文件命名 
+
+文件名反映了它所包含的实现类的名字，遵从你所在项目的习惯。
+
+文件扩展名使用如下规则
+
+|.h|      C/C++/Objective-C header file|
+-+-----------+-- 
+|.m|      Objective-C implementation file|
+|.mm|     Objective-C++ implementation file|
+|.cc|     Pure C++ implementation file|
+|.c|      C implementation file|
+
+
+类别的文件名应该包含扩展类的名字，比如GTMNSString+Utils.h or GTMNSTextView+Autocomplete.h 
+
