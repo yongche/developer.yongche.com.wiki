@@ -27,10 +27,7 @@ Cocoa是Mac OS X的主要应用框架，提供迅速开发各种功能的Mac OS 
 // documenting.
 //
 // (no blank line between this comment and the interface)
-@interface GTMFoo : NSObject {
-  NSString *foo_;
-  NSString *bar_;
-}
+@interface GTMFoo : NSObject 
 
 @property (strong, nonatomic) NSString *foo;
 @property (strong, nonatomic) NSString *bar;
@@ -47,4 +44,139 @@ Cocoa是Mac OS X的主要应用框架，提供迅速开发各种功能的Mac OS 
 - (BOOL)doWorkWithString:(NSString *)blah;
 
 @end
+```
+
+下例是一份源文件，展示对接口的@implementation 的实现的正确注释和留间隔。
+
+```
+//
+//  GTMFoo.m
+//  FooProject
+//
+//  Created by Greg Miller on 6/13/08.
+//  Copyright 2008 Google, Inc. All rights reserved.
+//
+
+#import "GTMFoo.h"
+
+
+@implementation GTMFoo
+
++ (id)fooWithString:(NSString *)string {
+  return [[self alloc] initWithString:string];
+}
+
+// Must always override super's designated initializer.
+- (id)init {
+  return [self initWithString:nil];
+}
+
+- (id)initWithString:(NSString *)string {
+  if ((self = [super init])) {
+    _foo = string;
+    _bar = [[NSString alloc] initWithFormat:@"hi %d", 3];
+  }
+  return self;  
+}
+
+- (BOOL)doWorkWithString:(NSString *)blah {
+  // ...
+  return NO;
+}
+
+@end
+```
+
+### 间隔与格式化
+
+#### 空格对tab键
+
+仅使用空格，缩进四个。
+
+我们使用空格用于缩进，不要在编码时使用tab键，你应该设置你的编辑器将tab键转换成对应的空格。
+
+#### 行长度 
+
+代码中的每行文本不要超过80个字符的长度。
+
+尽管Objective-C正变得比C++更加繁冗，为了保持规范的互通性，我们还是决定保持80字符长度的限制。这比你想象中的更容易做到。
+
+我们知道本条款是有争议的，但已有此多的代码已经遵从了本条款，即使只是保持一致性也是一个充足的理由。
+
+你可以在Xcode里清楚地发现代码中的违规，设置  Xcode > Preferences > Text Editing > Show page guide. (之后就可以在代码编辑区域里看到一条指定字符长度的指示线了)
+
+#### 方法声明与定义 
+
+留一个空格在-或+和返回类型之间，但参数列表里的参数之间不要留间隔。
+
+方法应该写成这样:
+
+```
+- (void)doSomethingWithString:(NSString *)theString {
+  ...
+}
+```
+
+星号前的空格是可选的，你可以根据原来的代码风格自行决定。
+
+如果参数过多，推荐每个参数各占一行。使用多行的情况下，以参数前的冒号用于对齐:
+
+```
+- (void)doSomethingWith:(GTMFoo *)theFoo
+                   rect:(NSRect)theRect
+               interval:(float)theInterval {
+  ...
+}
+```
+
+ 当第一个关键字比其他的短时，后续行至少缩进四个空格。这样你可以让后续的关键字垂直对齐，而不是用冒号对齐:
+
+```
+- (void)short:(GTMFoo *)theFoo
+    longKeyword:(NSRect)theRect
+    evenLongerKeyword:(float)theInterval {
+  ...
+}
+```
+
+### 方法调用
+
+方法调用的格式和方法声明时的格式时一致的，如果格式风格可选，遵从原有代码的风格。
+
+调用应该将所有参数写在一行:
+
+```
+[myObject doFooWith:arg1 name:arg2 error:arg3];
+```
+
+或者每个参数一行，用冒号对齐:
+(对齐效果如前说明)
+
+```
+[myObject doFooWith:arg1
+               name:arg2
+              error:arg3];
+```
+
+不要使用如下风格的写法
+
+```
+[myObject doFooWith:arg1 name:arg2  // some lines with >1 arg
+              error:arg3];
+
+[myObject doFooWith:arg1
+               name:arg2 error:arg3];
+
+[myObject doFooWith:arg1
+          name:arg2  // aligning keywords instead of colons
+          error:arg3];
+```
+
+在声明和定义时，如果因为关键字长度使就算有四个空格在前仍然无法用冒号对齐，那么就让后续行缩进四个空格而不是冒号对齐:
+
+
+```
+[myObj short:arg1
+    longKeyword:arg2
+    evenLongerKeyword:arg3];
 ```
