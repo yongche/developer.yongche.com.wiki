@@ -253,6 +253,53 @@ DELETE /v2/order/:order_id
 |result|info:是否收取取消费用| |
 
 
+## 修改订单(modify)
+
+```
+PUT /v2/order/:order_id
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id| 订单号||
+|passenger_name|乘车人姓名||test| 
+|passenger_phone|乘车人电话||111111111| 
+|passenger_number|乘车人数||| 
+|invoice|是否需要发票||1| 
+|receipt_title|发票抬头||**有限公司| 
+|receipt_content|发票内容||打车费| 
+|address|发票邮寄地址||总部基地| 
+|postcode|邮政编码||100000| 
+
+
+返回数据
+
+```
+
+{
+    "code":200,
+    "msg":"OK",
+    "result":{
+               'info':'修改成功'
+             }
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|result|info:错误信息| |
+
+
 ## 获得订单计费信息(calculate)
 
 ```
