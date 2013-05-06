@@ -268,7 +268,6 @@ PUT /v2/order/:order_id
 
 |名称| 含义|说明|
 ----|----|----|----
-|order_id| 订单号||
 |passenger_name|乘车人姓名||test| 
 |passenger_phone|乘车人电话||111111111| 
 |passenger_number|乘车人数||| 
