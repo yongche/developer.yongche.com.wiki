@@ -47,6 +47,8 @@ GET /v2/price/:city
 |city| 城市|例如bj|
 |type| 产品类型||
 
+city城市简写可以从[/v2/service](service#service)接口获得
+
 返回数据
 
 ```
