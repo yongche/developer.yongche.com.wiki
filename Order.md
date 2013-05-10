@@ -150,6 +150,7 @@ POST /v2/order
 |receipt_content|发票内容||打车费| 
 |address|发票邮寄地址||总部基地| 
 |postcode|邮政编码||100000| 
+|sms|客户留言||| 
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|1| 
 |ad|第三方的额外信息，对账用，json格式|可选|`{"wid":1}`| 
 
