@@ -167,7 +167,6 @@ GET /v2/fence
 {
 code: 200,
 msg: "OK",
-city: "bj",
 result: {
 flag: 2,
 route_time: 5580,
