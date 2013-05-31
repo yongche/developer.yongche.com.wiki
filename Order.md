@@ -242,7 +242,8 @@ DELETE /v2/order/:order_id
     "code":200,
     "msg":"OK",
     "result":{
-               'info':'可以取消订单'
+               'info':'可以取消订单',
+               'fee':1
              }
 }
 
@@ -253,7 +254,7 @@ DELETE /v2/order/:order_id
 |字段|含义| 说明|
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|info:是否收取取消费用| |
+|result|info:是否收取取消费用 fee:1需收取费用,2无需收费| |
 
 
 ## 修改订单(modify)
