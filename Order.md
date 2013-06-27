@@ -362,6 +362,8 @@ GET /v2/order/calculate/:order_id
 |kilo_length|实际公里数|单位:公里|
 |fee_per_hour|时租单价|单位:元/小时(时租产品专用)|
 |time_fee|时租总费用|单位:元(时租产品专用)|
+|fee_per_kilo|公里单价|单位:元/公里(时租产品专用)|
+|kilo_fee|公里总费用|单位:元(时租产品专用)|
 |fixed_fee|固定价格产品服务费|单位:元(固定价格产品专用)|
 |extra_distance|超公里数|单位:公里|
 |extra_distance_danjia|超公里单价|单位:元/公里|
