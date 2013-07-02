@@ -40,7 +40,7 @@ POST /v2/oauth/access_token
 |参数名|必选|类型|说明|
 ----|----|----|----
 |code|yes|string|调用authorize接口获得的code值|
-|redirect_url|yes|string|回调地址，需要与注册应用时的回调地址一致|
+|redirect_uri|yes|string|回调地址，需要与注册应用时的回调地址一致|
 
 以php的请求代码为例
 
