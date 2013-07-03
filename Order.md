@@ -144,7 +144,6 @@ POST /v2/order
 |passenger_name|乘车人姓名||test| 
 |passenger_phone|乘车人电话||111111111| 
 |passenger_number|乘车人数||| 
-|corporate|结算的企业账户||111| 
 |invoice|是否需要发票||1| 
 |receipt_title|发票抬头||**有限公司| 
 |receipt_content|发票内容||打车费| 
