@@ -6,6 +6,8 @@
 * [取消订单](order#delete)
 * [修改订单](order#modify)
 * [查询单一订单费用](order#calculate)
+* [按照第三方业务流水号取消订单](order#app_delete)
+* [按照第三方业务流水号修改订单](order#app_modify)
 
 ## 获得订单列表(list)
 
@@ -414,4 +416,39 @@ result: {
 |cancel_pay_amount|未付金额|
 |cancel_change_amount|退款金额|
 
+## 按照第三方业务流水号取消订单(app_delete)
 
+```
+DELETE /v2/order/app/:app_trade_no
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|app_trade_no| 第三方业务流水号|required|
+
+其它参数和[取消订单](order#delete)接口相同
+
+
+## 按照第三方业务流水号修改订单(app_modify)
+
+```
+PUT /v2/order/app/:app_trade_no
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|app_trade_no| 第三方业务流水号|required|
+
+其它参数和[修改订单](order#modify)接口相同
