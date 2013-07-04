@@ -12,7 +12,11 @@ GET /v2/oauth/authorize
 
 参数
 
-无
+|参数名|必选|类型|说明|
+----|----|----|----
+|client_id|yes|string|申请应用时分配的AppKey|
+|response_type|yes|string|请求类型，填写code|
+|response_uri|yes|string|回调uri|
 
 返回结果
 
