@@ -374,6 +374,8 @@ GET /v2/order/calculate/:order_id
 |extra_time_fee|超小时总费用|单位:元|
 |parking_amount|停车费||
 |highway_amount|高速费||
+|airport_service_amount|机场服务费||
+|night_amount|夜间服务费费||
 |kongshi_distance|空驶距离|单位:公里| 
 |kongshi_distance_danjia|空驶单价|单位:元/公里|
 |kongshi_fee|空驶费 ||
