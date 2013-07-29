@@ -134,6 +134,7 @@ POST /v2/order
 |city| 城市||bj| 
 |type| 产品类型||7| 
 |aircode|机场三字码|接送机必填|PEK| 
+|flight_number|航班号|不是必须，只是记录一下|ca1801| 
 |car_type_id| 车型||2| 
 |start_position|出发地点||总部基地| 
 |expect_start_longitude|出发地点经度||39.955538| 
