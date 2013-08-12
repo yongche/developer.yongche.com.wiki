@@ -1,7 +1,7 @@
 # 订单接口
 
 * [获得订单列表](order#list)
-* [获得单一订单信息](order#row)
+* [获得单一订单信息](order#%E8%8E%B7%E5%BE%97%E5%8D%95%E4%B8%80%E8%AE%A2%E5%8D%95%E4%BF%A1%E6%81%AF)
 * [创建订单](order#create)
 * [取消订单](order#delete)
 * [修改订单](order#modify)
@@ -10,8 +10,6 @@
 * [按照第三方业务流水号修改订单](order#app_modify)
 
 ## 获得订单列表 
-
-<a name="list"></a>
 
 ```
 GET /v2/order
@@ -73,7 +71,7 @@ GET /v2/order
 |result|数组，该用户订单列表| |
 
 
-## 获得单一订单信息(row)
+## 获得单一订单信息
 
 ```
 GET /v2/order/order_id
