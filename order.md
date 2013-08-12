@@ -2,12 +2,12 @@
 
 * [获得订单列表](order#list)
 * [获得单一订单信息](order#%E8%8E%B7%E5%BE%97%E5%8D%95%E4%B8%80%E8%AE%A2%E5%8D%95%E4%BF%A1%E6%81%AF)
-* [创建订单](order#create)
-* [取消订单](order#delete)
-* [修改订单](order#modify)
-* [查询单一订单费用](order#calculate)
-* [按照第三方业务流水号取消订单](order#app_delete)
-* [按照第三方业务流水号修改订单](order#app_modify)
+* [创建订单](order#%E5%88%9B%E5%BB%BA%E8%AE%A2%E5%8D%95)
+* [取消订单](order#%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95)
+* [修改订单](order#)
+* [查询单一订单费用](order#)
+* [按照第三方业务流水号取消订单](order#)
+* [按照第三方业务流水号修改订单](order#)
 
 ## 获得订单列表 
 
@@ -213,7 +213,7 @@ POST /v2/order
 |order_id|订单号||
 
 
-## 取消订单(delete)
+## 取消订单
 
 ```
 DELETE /v2/order/:order_id
@@ -264,7 +264,7 @@ DELETE /v2/order/:order_id
 |result|info:是否收取取消费用 fee:1需收取费用,2无需收费| |
 
 
-## 修改订单(modify)
+## 修改订单
 
 ```
 PUT /v2/order/:order_id
@@ -310,7 +310,7 @@ PUT /v2/order/:order_id
 |result|info:错误信息| |
 
 
-## 获得订单计费信息(calculate)
+## 获得订单计费信息
 
 ```
 GET /v2/order/calculate/:order_id
@@ -423,7 +423,7 @@ result: {
 |cancel_pay_amount|未付金额|
 |cancel_change_amount|退款金额|
 
-## 按照第三方业务流水号取消订单(app_delete)
+## 按照第三方业务流水号取消订单
 
 ```
 DELETE /v2/order/app/:app_trade_no
@@ -442,7 +442,7 @@ DELETE /v2/order/app/:app_trade_no
 其它参数和[取消订单](order#delete)接口相同
 
 
-## 按照第三方业务流水号修改订单(app_modify)
+## 按照第三方业务流水号修改订单
 
 ```
 PUT /v2/order/app/:app_trade_no
