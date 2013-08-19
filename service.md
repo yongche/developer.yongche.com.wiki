@@ -64,6 +64,7 @@ city城市简写可以从[/v2/service](service#service)接口获得
             "brand":"伊兰特,速腾,科鲁兹,本田风范",
             "person_number":4,
             "min_response_time":1,
+            "min_fee": 50,           
             "fee":168,
             "time_length":1,
             "distance":40,
@@ -87,6 +88,7 @@ city城市简写可以从[/v2/service](service#service)接口获得
 |person_number|可乘人数|
 |min_response_time|最小响应时长|
 |min_time_length|最小起租时长|
+|min_fee|最小起租费用（单位：元)|
 |fee_per_kilometer|每公里钱数|
 |fee_per_hour|每小时钱数|
 		
@@ -191,4 +193,3 @@ end_deadhead_distance_fee: 48897
 |start_deadhead_distance_fee|起点空驶费|单位：元|
 |end_deadhead_distance|终点空驶距离|单位：公里|
 |end_deadhead_distance_fee|终点空驶费|单位：元|
-
