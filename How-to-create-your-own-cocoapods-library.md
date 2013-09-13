@@ -43,3 +43,5 @@ cocoapods提供了大量的第三方库供我们使用，它大大方便了我�
 * s.require_arc：true/false库是不是支持arc
 
 * s.denpendency：库所依赖的其他库，比如你用到了json，那就需要指定一个json库的名字，有必要的话还需要指定版本，格式跟在Podfile中一样
+
+具体的podspec文件可以参考[这个工程](https://github.com/yongche/yc-ios-voice)的podspec
