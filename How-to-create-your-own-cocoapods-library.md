@@ -8,6 +8,6 @@ cocoapods提供了大量的第三方库供我们使用，它大大方便了我�
 
 第二步：在git仓库的根目录下创建一个[NAME].podspec的文件，使用如下命令创建
 
-```pod spec create [NAME]
-```
+```pod spec create [NAME]```
+
 第三步：编辑[NAME].podspec文件。可以使用系统的文本编辑来编辑，也可以使用命令行来编辑。可以参考[这个链接](http://docs.cocoapods.org/specification.html)
