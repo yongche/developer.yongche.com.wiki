@@ -15,3 +15,31 @@ cocoapods提供了大量的第三方库供我们使用，它大大方便了我�
 第四步：将podspec文件添加到git的版本管理，并且commit到git服务器。
 
 第五步：提交podspec文件之后，就可以使用[这里](https://github.com/yongche/yc-ios-voice/wiki/Tutorial)介绍的方法导入这个库了。
+
+## podspec文件说明
+
+* s.name:这个不用多说，当然就是库的名字了。在Podfile里引用的时候，要跟这个名字对应。
+
+* s.version:库的版本。现在我还不知道这里的版本号跟podfile指定的版本号有什么关系，如果有了解的同学请补充一下。
+
+* s.summary:库的简介，简要说明一下这个库是干什么的
+
+* s.homepage:可以指定一个主页，这个不是特别重要
+
+* s.license：指定库的license
+
+* s.source:库的源代码所在的地方
+
+* s.source_files：在这里指定你要加入到库中得文件
+
+* s.exclude_files:不需要包含进库中得文件，也就是需要忽略的文件。如果你在s.source_files中使用*这样的通配符，可以在这里排除一些不需要的文件
+
+* s.resource/s.resources:库需要包含的资源文件，比如图片什么的
+
+* s.framework/s.frameworks:库中使用到的framework、比如AVFoundation等
+
+* s.library/s.libraries:库中使用到的library，比如libstdc++.dylib等 
+
+* s.require_arc：true/false库是不是支持arc
+
+* s.denpendency：库所依赖的其他库，比如你用到了json，那就需要指定一个json库的名字，有必要的话还需要指定版本，格式跟在Podfile中一样
