@@ -10,4 +10,8 @@ cocoapods提供了大量的第三方库供我们使用，它大大方便了我�
 
 ```pod spec create [NAME]```
 
-第三步：编辑[NAME].podspec文件。可以使用系统的文本编辑来编辑，也可以使用命令行来编辑。可以参考[这个链接](http://docs.cocoapods.org/specification.html)
+第三步：编辑[NAME].podspec文件。可以使用系统的文本编辑来编辑，也可以使用命令行来编辑。可以参考[这个链接](http://docs.cocoapods.org/specification.html)里的说明来修改podspec文件。修改完之后将podspec文件添加到git
+
+第四步：将podspec文件添加到git的版本管理，并且commit到git服务器。
+
+第五步：提交podspec文件之后，就可以使用[这里](https://github.com/yongche/yc-ios-voice/wiki/Tutorial)介绍的方法导入这个库了。
