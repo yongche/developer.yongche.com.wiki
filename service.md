@@ -5,7 +5,7 @@
 * [查询车辆信息](service#car)
 * [查询单独一辆车的信息](service#single-car)
 * [获得电子围栏、空驶费](service#fence)
-
+* [获得夜间服务费](service#nightfee)
 ## 可用服务(service)
 
 ```
@@ -193,3 +193,44 @@ end_deadhead_distance_fee: 48897
 |start_deadhead_distance_fee|起点空驶费|单位：元|
 |end_deadhead_distance|终点空驶距离|单位：公里|
 |end_deadhead_distance_fee|终点空驶费|单位：元|
+
+
+
+## 获得夜间服务费(nightfee)
+
+```
+GET /v2/nightfee
+```
+
+作用：根据城市和车型获取夜间服务费
+     
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|car_type_id|车型id||
+|city|城市| |
+
+
+返回数据
+
+```
+
+{
+code: 200,
+msg: "OK",
+result: {
+night_fee: 200
+}
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误|
+|msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
+|result|数组，返回信息| |
+|night_fee|夜间服务费|单位：元|
