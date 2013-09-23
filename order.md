@@ -139,11 +139,13 @@ POST /v2/order
 |flight_number|航班号|不是必须，只是记录一下|ca1801| 
 |car_type_id| 车型||2| 
 |start_position|出发地点||总部基地| 
+|start_address|出发详细地点||总部基地详细| 
 |expect_start_longitude|出发地点经度||39.955538| 
 |expect_start_latitude|出发地点纬度||116.458637| 
 |time|出发时间||2013-04-19 11:22:33| 
 |rent_time|使用时长|单位：小时|2| 
 |end_position|目的地点||总部基地| 
+|end_address|目的详细地点||总部基地详细| 
 |expect_end_longitude|目的地点经度||39.911093| 
 |expect_end_latitude|目的地点纬度||116.373055| 
 |passenger_name|乘车人姓名||test| 
