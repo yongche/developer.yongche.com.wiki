@@ -383,7 +383,7 @@ port = [network port];
 ```
 @interface MyClass : NSObject 
 
-@property(copy, nonatomic) NSString *name;
+@property (copy, nonatomic) NSString *name;
 @end
 
 @implementation MyClass
@@ -396,7 +396,7 @@ port = [network port];
 
 ```
 @interface MyClass : NSObject 
-@property(copy, nonatomic) NSString *name;
+@property (copy, nonatomic) NSString *name;
 @end
 
 @implementation MyClass
