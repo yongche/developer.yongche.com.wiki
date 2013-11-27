@@ -66,7 +66,7 @@ city城市简写可以从[/v2/service](service#service)接口获得
             "name":"经济车型",
             "brand":"伊兰特,速腾,科鲁兹,本田风范",
             "person_number":4,
-            pic: "http://i2.sandbox.yongche.org/images/app/car/car_2.jpg?1385238319",
+            "pic": "http://i2.sandbox.yongche.org/images/app/car/car_2.jpg?1385238319",
             "min_response_time":1,
             "min_fee": 50,           
             "fee":168,
@@ -105,6 +105,7 @@ city城市简写可以从[/v2/service](service#service)接口获得
 |name|车型名字|
 |brand|该车型的车辆类型|
 |person_number|可乘人数|
+|pic|车型图片|
 |min_response_time|最小响应时长	|
 |fee_per_kilometer|每公里钱数|
 |fee_per_hour|每小时钱数|
