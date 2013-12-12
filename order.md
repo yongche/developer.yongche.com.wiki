@@ -317,7 +317,7 @@ PUT /v2/order/:order_id
 ## 异常订单接口
 
 ```
-POST /v2/order/:order_id
+POST /v2/order/abnormal/:order_id
 ```
 
 是否需要用户授权？
