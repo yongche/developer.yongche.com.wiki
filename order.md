@@ -94,20 +94,35 @@ GET /v2/order/order_id
 ```
 
 {
-    "code":200,
-    "msg":"OK",
-    "result":
-             {"order_id":200129059,
-              "city":"北京",
-              "total_amount":"80.00",
-              "start_position":"总部基地",
-              "end_position":"中关村",
-              "msg":"",
-              "status":2
-              ...
-              }
+    code: 200,
+    msg: "OK",
+    result: {
+          order_id: 200300192,
+          type: 1,
+          city: "北京",
+          create_time: 1387529001,
+          car_type_id: 2,
+          car_type: "舒适车型",
+          expect_start_time: 1388291400,
+          time_length: 3600,
+          user_id: 3292,
+          corporate_id: 2148,
+          passenger_name: "111",
+          passenger_number: 4,
+          passenger_phone: "16811865049",
+          total_amount: "0.00",
+          start_position: "首都机场T1航站楼",
+          start_address: "123",
+          end_position: "总部基地",
+          end_address: "456",
+          flight_number: "",
+          msg: "111111111111",
+          status: 2,
+          driver_name: "",
+          driver_phone: "",
+          vehicle_number: ""
+      }
 }
-
 ```
 
 #### 数据说明
