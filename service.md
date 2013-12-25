@@ -6,6 +6,7 @@
 * [查询单独一辆车的信息](service#single-car)
 * [获得电子围栏、空驶费](service#fence)
 * [获得夜间服务费](service#nightfee)
+* [获得机场信息](service#airport)
 
 
 ## 可用服务(service)
@@ -240,3 +241,42 @@ night_fee: 200
 |msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
 |result|数组，返回信息| |
 |night_fee|夜间服务费|单位：元|
+
+
+
+## 获得机场信息(airport)
+
+```
+GET /v2/airport
+```
+
+作用：获得城市机场数据
+     
+返回数据
+
+```
+{
+code: 200,
+msg: "OK",
+bj: {
+short: "bj",
+en: "beijing",
+name: "北京",
+airport: {
+PEK: {
+name: "北京首都国际机场",
+lng: 116.58797,
+lat: 40.08029,
+terminal_list: "[{"code":"T1","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a1\u53f7\u822a\u7ad9\u697c","lng":116.58797,"lat":40.08029,"i":"3\u53f7\u51fa\u53e3","o":""},{"code":"T2","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a2\u53f7\u822a\u7ad9\u697c","lng":116.59348,"lat":40.07958,"i":"9\u53f7\u51fa\u53e3","o":"5\u53f7\u51fa\u53e3"},{"code":"T3","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a3\u53f7\u822a\u7ad9\u697c","lng":116.6162,"lat":40.05446,"i":"\u6807\u5fd7\u7269\u4f53\u4e5d\u9f99\u58c1","o":"\u6807\u5fd7\u7269\u4f53\u4e5d\u9f99\u58c1"}]"
+}
+}
+},
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误|
+|msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
+|short|城市缩写| |
