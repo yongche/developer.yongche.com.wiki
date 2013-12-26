@@ -445,6 +445,9 @@ GET /v2/order/calculate/:order_id
 |order_amount|应付金额||
 |deposit|已付金额||
 |pay_amount|未付金额||
+|adjust_fee|调整金额||
+|other_fee|其他费用金额||
+|other_fee_msg|其他费用描述||
 
 
 ####  第二种情况：订单已经取消
