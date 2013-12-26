@@ -258,19 +258,21 @@ GET /v2/airport
 {
 code: 200,
 msg: "OK",
+result: {
 bj: {
 short: "bj",
 en: "beijing",
 name: "北京",
 airport: {
-PEK: {
-name: "北京首都国际机场",
-lng: 116.58797,
-lat: 40.08029,
-terminal_list: "[{"code":"T1","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a1\u53f7\u822a\u7ad9\u697c","lng":116.58797,"lat":40.08029,"i":"3\u53f7\u51fa\u53e3","o":""},{"code":"T2","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a2\u53f7\u822a\u7ad9\u697c","lng":116.59348,"lat":40.07958,"i":"9\u53f7\u51fa\u53e3","o":"5\u53f7\u51fa\u53e3"},{"code":"T3","name":"\u5317\u4eac\u9996\u90fd\u673a\u573a3\u53f7\u822a\u7ad9\u697c","lng":116.6162,"lat":40.05446,"i":"\u6807\u5fd7\u7269\u4f53\u4e5d\u9f99\u58c1","o":"\u6807\u5fd7\u7269\u4f53\u4e5d\u9f99\u58c1"}]"
+   PEK: {
+   name: "北京首都国际机场",
+   lng: 116.59457397461,
+   lat: 40.085968017578,
+   terminal_list: "    [{"code":"T1","lng":116.59457397461,"lat":40.085968017578,"name":"\u5317\u4eac\u9996\u90fd\u673a\u573a1\u53f7\u822a\u7ad9\u697c"},{"code":"T2","lng":116.60007476807,"lat":40.085311889648,"name":"\u5317\u4eac\u9996\u90fd\u673a\u573a2\u53f7\u822a\u7ad9\u697c"},{"code":"T3","lng":116.62265014648,"lat":40.060562133789,"name":"\u5317\u4eac\u9996\u90fd\u673a\u573a3\u53f7\u822a\u7ad9\u697c"}]"
 }
 }
 },
+sh: {
 ```
 
 #### 数据说明
