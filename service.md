@@ -283,3 +283,14 @@ result: {
 |code|状态| 200：正确返回  400：发生错误|
 |msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
 |short|城市缩写| |
+|en|城市英文名||
+|name|城市中文名||
+|airport|机场列表||
+|airport-name|机场名||
+|airport-lng|机场经度||
+|airport-lat|机场纬度||
+|terminal_list|航站楼信息||
+|terminal_list-code|航站楼代码||
+|terminal_list-name|航站楼名字||
+|terminal_list-lng|航站楼经度||
+|terminal_list-lat|航站楼纬度||
