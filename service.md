@@ -93,7 +93,7 @@ city城市简写可以从[/v2/service](service#service)接口获得
 |person_number|可乘人数|
 |pic|车型图片|
 |min_response_time|最小响应时长|
-|min_time_length|最小起租时长|
+|min_time_length|最小起租时长(现在已经废弃，以min_fee为准，为兼容以前的接口，暂时保留|
 |min_fee|最小起租费用（单位：元)|
 |fee_per_kilometer|每公里钱数|
 |fee_per_hour|每小时钱数|
