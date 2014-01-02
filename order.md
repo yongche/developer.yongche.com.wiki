@@ -147,38 +147,38 @@ POST /v2/order
 
 输入参数
 
-|名称| 含义| 说明|举例| 
+|名称| 含义| 说明(*必填)|举例| 
 ----|----|----|----| 
-|city| 城市||bj| 
-|type| 产品类型||7| 
+|city| 城市|*|bj| 
+|type| 产品类型|*|7| 
 |aircode|机场三字码|接送机必填|PEK| 
 |flight_number|航班号|不是必须，只是记录一下|ca1801| 
-|car_type_id| 车型||2| 
-|start_position|出发地点||总部基地| 
+|car_type_id| 车型|*|2| 
+|start_position|出发地点|*|总部基地| 
 |start_address|出发详细地点||总部基地详细| 
-|expect_start_longitude|出发地点经度||39.955538| 
-|expect_start_latitude|出发地点纬度||116.458637| 
-|time|出发时间||2013-04-19 11:22:33| 
-|rent_time|使用时长|单位：小时|2| 
-|end_position|目的地点||总部基地| 
+|expect_start_longitude|出发地点经度|*|39.955538| 
+|expect_start_latitude|出发地点纬度|*|116.458637| 
+|time|出发时间|*|2013-04-19 11:22:33| 
+|rent_time|使用时长|单位：小时,时租必填|2| 
+|end_position|目的地点|时租小于等于2小时，送机必填|总部基地| 
 |end_address|目的详细地点||总部基地详细| 
-|expect_end_longitude|目的地点经度||39.911093| 
-|expect_end_latitude|目的地点纬度||116.373055| 
-|passenger_name|乘车人姓名||test| 
-|passenger_phone|乘车人电话||111111111| 
+|expect_end_longitude|目的地点经度|同end_position|39.911093| 
+|expect_end_latitude|目的地点纬度|同end_position|116.373055| 
+|passenger_name|乘车人姓名|*|test| 
+|passenger_phone|乘车人电话|*|111111111| 
 |passenger_number|乘车人数||| 
 |invoice|是否需要发票||1| 
-|receipt_title|发票抬头||**有限公司| 
-|receipt_content|发票内容||打车费| 
-|address|发票邮寄地址||总部基地| 
-|postcode|邮政编码||100000| 
+|receipt_title|发票抬头|invoice为1必填|**有限公司| 
+|receipt_content|发票内容|invoice为1必填|打车费| 
+|address|发票邮寄地址|invoice为1必填|总部基地| 
+|postcode|邮政编码|invoice为1必填|100000| 
 |receipt_user|发票接收人姓名||| 
 |receipt_phone|发票接收人电话||| 
 |msg|客户留言||| 
 |is_asap|是否随叫随到|1表示是随叫随到的订单，0表示是普通订单||
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|对于yop企业，特殊处理，把乘车人当做订车人接收短信| 
 |ad|第三方的额外信息，对账用，json格式|可选|`{"wid":1}`| 
-|app_trade_no|第三方的订单号，字符串类型，不可重复,用于排除重复订单请求。|可选|order_12345|
+|app_trade_no|第三方的订单号，字符串类型，不可重复,用于排除重复订单请求，最好填写|可选|order_12345|
 
 #### 输入参数举例
 
