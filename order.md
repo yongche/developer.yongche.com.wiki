@@ -75,7 +75,7 @@ GET /v2/order
 ## 获得单一订单信息
 
 ```
-GET /v2/order/order_id
+GET /v2/order/:order_id
 ```
 
 是否需要用户授权？
