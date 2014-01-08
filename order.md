@@ -9,6 +9,8 @@
 * [查询单一订单费用](order#%E8%8E%B7%E5%BE%97%E5%8D%95%E4%B8%80%E8%AE%A2%E5%8D%95%E4%BF%A1%E6%81%AF)
 * [按照第三方业务流水号取消订单](order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95)
 * [按照第三方业务流水号修改订单](order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)
+* [订单推送说明](order#%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)
+
 
 ## 获得订单列表 
 
@@ -518,3 +520,25 @@ PUT /v2/order/app/:app_trade_no
 |app_trade_no| 第三方业务流水号|required|
 
 其它参数和[修改订单](order#modify)接口相同
+
+
+
+## 订单推送接口说明
+
+```
+格式：{第三方推送url} + yongche_order_id=易到订单号&yongche_order_status=订单状态
+```
+
+易到会在订单状态发生变化的时候，给第三方推送相关信息
+
+以下状态会在上面的基础上，加推一些信息：
+
+|订单状态| 加推字段|说明|
+----|----|----|
+服务结束|abnormal|异常状态|
+取消|reason_id|合作方取消全部是100，易到取消为实际原因id|
+调整金额|adjust_flag = 1 & abnormal||
+扣款|withdraw_flag = 1||
+
+
+
