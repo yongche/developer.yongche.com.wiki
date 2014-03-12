@@ -46,7 +46,6 @@ GET /v2/order
 | 8|取消| 
 
 访问示例
-
 http://sandbox.open.yongche.org/v2/order?access_token=***
 
 
@@ -96,8 +95,7 @@ GET /v2/order/:order_id
 |order_id| 订单号||
 
 访问示例
-
-http://sandbox.open.yongche.org/v2/order/200360167?access_token=
+http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 
 
 返回数据
@@ -210,13 +208,15 @@ POST /v2/order
             'expect_end_longitude' => '116.373055',
             'passenger_name' => 'test',
             'passenger_phone' => '111111111',
-            //'corporate' => 897,
             'invoice' => 1,
             'receipt_title' => '111111111',
             'receipt_content' => '22222222',
             'address' => '3333333',
             'postcode' => '100000',
             'sms_type' => 1,       //给乘车人发短信
+            'msg'=>'111111111111',
+            'app_trade_no' => 'ceshi2013101401811',
+            ''access_token' => '***'
             );  
 
 ```
