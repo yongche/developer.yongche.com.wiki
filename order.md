@@ -220,9 +220,14 @@ POST /v2/order
             );  
 
 ```
+
+访问示例
+http://sandbox.open.yongche.org/v2/order
+
 返回数据
 
 ```
+
 
 {
     "code":200,
@@ -558,4 +563,3 @@ PUT /v2/order/app/:app_trade_no
 |3|后台操作人员设置的异常||
 |-1|异常已经处理完成||
 |0|没有异常||
-
