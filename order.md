@@ -45,6 +45,11 @@ GET /v2/order
 | 7|服务结束| 
 | 8|取消| 
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/order?access_token=***
+
+
 返回数据
 
 ```
@@ -89,6 +94,10 @@ GET /v2/order/:order_id
 |名称| 含义|说明|
 ----|----|----
 |order_id| 订单号||
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/order/200360167?access_token=
 
 
 返回数据
