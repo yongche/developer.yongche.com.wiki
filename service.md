@@ -2,8 +2,8 @@
 
 * [可用服务](service#service)
 * [服务价格](service#price-for-service)
-* [查询车辆信息](service#car)
-* [查询单独一辆车的信息](service#single-car)
+* [查询车辆信息(暂不可用)](service#car)
+* [查询单独一辆车的信息(暂不可用)](service#single-car)
 * [获得电子围栏、空驶费](service#fence)
 * [获得夜间服务费](service#nightfee)
 * [获得机场信息](service#airport)
@@ -14,6 +14,11 @@
 ```
 GET /v2/service
 ```
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/service?access_token=
+
 
 返回数据
 
@@ -52,6 +57,11 @@ GET /v2/price/:city
 |aircode| 机场三字码|不传-取接送机里面价格最低的，传了-就按照实际的|
 
 city城市简写可以从[/v2/service](service#service)接口获得
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
+
 
 返回数据
 
@@ -168,6 +178,10 @@ GET /v2/fence
 |end_longitude|终点经度||
 |end_latitude|终点纬度||
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/fence/?access_token=***&car_type_id=3&city=haikou&type=7&longitude=110.206449&latitude=20.063414&start_longitude=110.46220958847&start_latitude=19.940275943494&end_longitude=110.206449&end_latitude=20.063414
+
 
 返回数据
 
@@ -218,6 +232,10 @@ GET /v2/nightfee
 |car_type_id|车型id||
 |city|城市| |
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/nightfee?access_token=***
+
 
 返回数据
 
@@ -251,7 +269,13 @@ GET /v2/airport
 ```
 
 作用：获得城市机场数据
-     
+
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/airport?access_token=***
+
+
 返回数据
 
 ```
