@@ -46,6 +46,7 @@ GET /v2/order
 | 8|取消| 
 
 访问示例
+
 http://sandbox.open.yongche.org/v2/order?access_token=***
 
 
@@ -95,6 +96,7 @@ GET /v2/order/:order_id
 |order_id| 订单号||
 
 访问示例
+
 http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 
 
@@ -222,6 +224,7 @@ POST /v2/order
 ```
 
 访问示例
+
 http://sandbox.open.yongche.org/v2/order
 
 返回数据
@@ -276,6 +279,10 @@ DELETE /v2/order/:order_id
 |54 |车辆未在预定时间到达| 
 |58 |其它| 
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/order/200312999
+
 #### 返回数据
 
 ```
@@ -322,6 +329,10 @@ PUT /v2/order/:order_id
 |address|发票邮寄地址||总部基地| 
 |postcode|邮政编码||100000| 
 
+访问示例 
+
+http://sandbox.open.yongche.org/v2/order/200312999
+
 
 #### 返回数据
 
@@ -362,6 +373,10 @@ POST /v2/order/abnormal/:order_id
 |abnormal_mark|订单异常状态|2： 客户设置的异常|2| 
 |abnormal_msg|异常原因||空驶公里数异常| 
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/order/abnormal/200296887
+
 
 #### 返回数据
 
@@ -398,6 +413,9 @@ GET /v2/order/calculate/:order_id
 ----|----|----
 |order_id| 订单号||
 
+访问示例
+
+http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 
 
 #### 第一种情况：订单已经结束
