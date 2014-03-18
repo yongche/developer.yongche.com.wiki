@@ -2,8 +2,6 @@
 
 * [可用服务](service#service)
 * [服务价格](service#price-for-service)
-* [查询车辆信息(暂不可用)](service#car)
-* [查询单独一辆车的信息(暂不可用)](service#single-car)
 * [获得电子围栏、空驶费](service#fence)
 * [获得夜间服务费](service#nightfee)
 * [获得机场信息](service#airport)
@@ -130,29 +128,6 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 ----|----|----
 |carType|数组，此种产品各种车型的价格| |
 
-## 查询车辆信息(car)
-
-```
-GET /v2/car
-```
-
-返回数据
-
-```
-{}
-```
-
-## 查询单独一辆车的信息(single car)
-
-```
-GET /v2/car/:car_id
-```
-
-返回数据
-
-```
-{}
-```
 
 ## 获得电子围栏、空驶费(fence)
 
