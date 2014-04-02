@@ -295,7 +295,7 @@ result: {
 |terminal_list-lng|航站楼经度||
 |terminal_list-lat|航站楼纬度||
 
-## 预估费用(estimated)
+## 预估费用(estimated)<a name="estimated"></a>
 
 ```
 POST /v2/cost/estimated
@@ -303,7 +303,7 @@ POST /v2/cost/estimated
 
 作用：获得预估费用
 
-<a name="estimated"></a>
+
 
 是否需要用户授权？
 
@@ -322,7 +322,7 @@ POST /v2/cost/estimated
 |expect_end_longitude|目的地点经度|*|39.911093| 
 |expect_end_latitude|目的地点纬度|*|116.373055|  
 |time|开始时间|*|2013-04-19 11:22:33| 
-|rent_time|使用时长|单位：小时,时租必填||2|
+|rent_time|使用时长 单位：小时,时租必填||2|
 |map_type|地图类型 1-百度 2-高德 默认 1-百度|*|2|
 
 #### 输入参数举例
