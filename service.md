@@ -353,8 +353,8 @@ http://sandbox.open.yongche.org/v2/cost/estimated
     "code":200,
     "msg":"OK",
     "result":{
-            "time_length":39,
-            "distance":32,
+            "time_length":2400,
+            "distance":3200,
             "total_fee":166,
             "estimated_price_detail":{
                     "fixed_fee":158,
