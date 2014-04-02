@@ -295,7 +295,7 @@ result: {
 |terminal_list-lng|航站楼经度||
 |terminal_list-lat|航站楼纬度||
 
-## 获得机场信息(airport)
+## 预估费用(estimated)
 
 ```
 POST /v2/cost/estimated
@@ -319,15 +319,15 @@ POST /v2/order
 ----|----|----|----| 
 |city| 城市|*|bj| 
 |type| 产品类型|*|7| 
-|aircode|机场三字码，接送机必传，接机则传到达机场三字码、送机则传起飞机场三字码接送机必填|PEK| 
+|aircode|机场三字码，接送机必传，接机则传到达机场三字码、送机则传起飞机场三字码接送机必填||PEK| 
 |car_type_id| 车型|*|2|
 |expect_start_longitude|出发地点经度|*|39.955538| 
 |expect_start_latitude|出发地点纬度|*|116.458637|
-|expect_end_longitude|目的地点经度|同end_position|39.911093| 
-|expect_end_latitude|目的地点纬度|同end_position|116.373055|  
+|expect_end_longitude|目的地点经度|*|39.911093| 
+|expect_end_latitude|目的地点纬度|*|116.373055|  
 |time|开始时间|*|2013-04-19 11:22:33| 
-|rent_time|使用时长|单位：小时,时租必填|2|
-|map_type|地图类型 1-百度 2-高德|默认 1-百度|2|
+|rent_time|使用时长|单位：小时,时租必填||2|
+|map_type|地图类型 1-百度 2-高德|默认 1-百度|*|2|
 
 #### 输入参数举例
 
@@ -394,4 +394,3 @@ extra_distance_fee|超公里费
 night_amount|夜间服务费
 kongshi_fee|空驶费
 airport_service_fee|机场服务费
-
