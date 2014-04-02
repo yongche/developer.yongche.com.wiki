@@ -376,7 +376,7 @@ http://sandbox.open.yongche.org/v2/cost/estimated
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 msg|提示信息
-time_length|预估时间（分钟）
+time_length|预估时间（秒）
 distance|预估距离（米）
 total_fee|总费用
 fixed_fee|固定产品价格
