@@ -583,7 +583,7 @@ PUT /v2/order/app/:app_trade_no
 |-1|异常已经处理完成||
 |0|没有异常||
 
-## 获得订单取消费用
+## 获得订单取消费用<a name="penalty"></a>
 
 ```
 GET /v2/cost/penalty
@@ -618,7 +618,7 @@ http://sandbox.open.yongche.org/v2/cost/penalty?order_id=order_id&access_token=*
 }
 ```
 
-#### 数据说明<a name="penalty"></a>
+#### 数据说明
 
 |字段|含义| 说明|
 ----|----|----
