@@ -5,6 +5,7 @@
 * [获得电子围栏、空驶费](service#fence)
 * [获得夜间服务费](service#nightfee)
 * [获得机场信息](service#airport)
+* [费用预估](service#estimated)
 
 
 ## 可用服务(service)
@@ -293,3 +294,104 @@ result: {
 |terminal_list-name|航站楼名字||
 |terminal_list-lng|航站楼经度||
 |terminal_list-lat|航站楼纬度||
+
+## 获得机场信息(airport)
+
+```
+POST /v2/cost/estimated
+```
+
+作用：获得预估费用
+
+<a name="estimated"></a>
+
+```
+POST /v2/order
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义| 说明(*必填)|举例| 
+----|----|----|----| 
+|city| 城市|*|bj| 
+|type| 产品类型|*|7| 
+|aircode|机场三字码，接送机必传，接机则传到达机场三字码、送机则传起飞机场三字码接送机必填|PEK| 
+|car_type_id| 车型|*|2|
+|expect_start_longitude|出发地点经度|*|39.955538| 
+|expect_start_latitude|出发地点纬度|*|116.458637|
+|expect_end_longitude|目的地点经度|同end_position|39.911093| 
+|expect_end_latitude|目的地点纬度|同end_position|116.373055|  
+|time|开始时间|*|2013-04-19 11:22:33| 
+|rent_time|使用时长|单位：小时,时租必填|2|
+|map_type|地图类型 1-百度 2-高德|默认 1-百度|2|
+
+#### 输入参数举例
+
+```
+
+    $params = array(
+            'city'=>'bj',
+            'type' => 7,
+            'aircode'=>'PEK', //接送机必填
+            'car_type_id' => 2,
+            'expect_start_latitude' => '39.955538',
+            'expect_start_longitude' => '116.458637',
+            'expect_end_latitude' => '39.911093',
+            'expect_end_longitude' => '116.373055',
+            'time' => '2013-04-19 11:22:33',
+            'rent_time' => 2,
+            'map_type' => 2
+            );  
+
+```
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/cost/estimated
+
+返回数据
+
+```
+
+
+{
+    "code":200,
+    "msg":"OK",
+    "result":{
+            "time_length":39,
+            "distance":32,
+            "total_fee":166,
+            "estimated_price_detail":{
+                    "fixed_fee":158,
+                    "extra_time_fee":0,
+                    "extra_distance_fee":8,
+                    "night_amount":0,
+                    "kongshi_fee ":0,
+                    "airport_service_fee":0
+            }
+    }
+}
+
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+msg|提示信息
+time_length|预估时间（秒）
+distance|预估距离（米）
+total_fee|总费用
+fixed_fee|固定产品价格
+extra_time_fee|超小时总费用
+extra_distance_fee|超公里费
+night_amount|夜间服务费
+kongshi_fee|空驶费
+airport_service_fee|机场服务费
+
