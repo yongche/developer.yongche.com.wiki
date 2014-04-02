@@ -580,3 +580,50 @@ PUT /v2/order/app/:app_trade_no
 |3|后台操作人员设置的异常||
 |-1|异常已经处理完成||
 |0|没有异常||
+
+## 获得订单取消费用
+
+```
+GET /v2/cost/penalty
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|order_id| 订单号||
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/cost/penalty?order_id=order_id&access_token=***
+
+
+返回数据
+
+```
+{
+    "code":200,
+    "msg":"OK",
+    "result":{ 
+        "allow_cancel":1,
+        "cancel_order_amount":159,
+        "state":"对罚金的说明"
+    }
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|msg|提示信息
+|result|数组，该订单信息
+|allow_cancel|是否允许取消 0：不允许、1：允许
+|cancel_order_amount|取消订单罚金金额
+|state|罚金的说明
+
