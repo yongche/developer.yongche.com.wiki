@@ -380,6 +380,8 @@ time_length|预估时间（秒）
 distance|预估距离（米）
 total_fee|总费用
 fixed_fee|固定产品价格
+time_fee|时租总费用
+kilo_fee|公里总费用
 extra_time_fee|超小时总费用
 extra_distance_fee|超公里费
 night_amount|夜间服务费
