@@ -121,7 +121,7 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 |fee_per_hour|每小时钱数|
 |fee|固定价格产品固定费用|
 |time_length|定价产品免费时长|
-|distance|固定价格产品包含里程(单位：米)|
+|distance|固定价格产品包含里程(单位：公里)|
 
 #### 数据说明
 
