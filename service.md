@@ -210,7 +210,7 @@ GET /v2/nightfee
 
 访问示例
 
-http://sandbox.open.yongche.org/v2/nightfee?access_token=***
+http://sandbox.open.yongche.org/v2/nightfee?access_token=***&city=bj&car_type_id=1
 
 
 返回数据
