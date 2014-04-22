@@ -485,6 +485,9 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 |adjust_fee|调整金额||
 |other_fee|其他费用金额||
 |other_fee_msg|其他费用描述||
+|actual_board_time|实际开始时间|2014-01-02 23:50:34|
+|actual_off_time|实际结束时间|2014-01-03 00:58:24|
+|actual_car_type|车辆品牌|GL8|
 
 
 ####  第二种情况：订单已经取消
