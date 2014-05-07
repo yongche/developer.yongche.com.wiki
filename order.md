@@ -59,13 +59,31 @@ http://sandbox.open.yongche.org/v2/order?access_token=***
     "code":200,
     "msg":"OK",
     "result":[
-             {"order_id":200129059,
-              "city":"北京",
-              "total_amount":"80.00",
-              "start_position":"总部基地",
-              "end_position":"中关村",
-              "msg":"",
-              "status":2},
+             {"order_id": 2004268149,
+             "type": 7,
+             "city": "北京",
+             "create_time": 1399431874,
+             "car_type_id": 1,
+             "car_type": "经济车型",
+             "expect_start_time": 1401337800,
+             "time_length": 3600,
+             "user_id": 3292,
+             "corporate_id": 2148,
+             "passenger_name": "111",
+             "passenger_number": 4,
+             "passenger_phone": "16811865049",
+             "total_amount": "0.00",
+             "start_position": "首都机场T1航站楼",
+             "start_address": "123",
+             "end_position": "总部基地",
+             "end_address": "456",
+             "flight_number": "CZ5131",
+             "msg": "111111111111",
+             "status": 2,
+             "driver_phone": "",
+             "vehicle_number": "",
+             "driver_name": "",
+             "car_brand": ""},
               ...
             ]
 }
@@ -77,7 +95,7 @@ http://sandbox.open.yongche.org/v2/order?access_token=***
 |字段|含义| 说明|
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|数组，该用户订单列表| |
+|result|数组，该用户订单列表（字段释义同【获得单一订单信息】）| |
 
 
 ## 获得单一订单信息
