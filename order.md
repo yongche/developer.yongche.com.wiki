@@ -132,7 +132,8 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
           status: 2,
           driver_name: "",
           driver_phone: "",
-          vehicle_number: ""
+          vehicle_number: "",
+          car_brand: ""
       }
 }
 ```
@@ -143,8 +144,10 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该订单信息| |
-
-
+|order_id|订单ID| |
+||| |
+||| |
+||| |
 ## 创建订单
 
 <a name="create"></a>
