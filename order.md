@@ -145,9 +145,31 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该订单信息| |
 |order_id|订单ID| |
-||| |
-||| |
-||| |||| |
+|type|服务类型| |
+|city|城市名称| |
+|create_time|订单创建时间| |
+|car_type_id|车型ID| |
+|car_type|车型| |
+|expect_start_time|预期上车时间| |
+|time_length|租用时长| |
+|user_id|用户ID| |
+|corporate_id|企业帐户ID| |
+|passenger_name|乘车人姓名| |
+|passenger_number|乘车人数| |
+|passenger_phone|乘车人电话| |
+|total_amount|总费用| |
+|start_position|出发地点| |
+|start_address|出发详细地址（可选）| |
+|end_position|下车地点| |
+|end_address|下车详细地址（可选）| |
+|flight_number|接机航班号| |
+|msg|客户留言(信息发给司机)| |
+|status|订单当前状态| |
+|driver_phone|司机电话| |
+|vehicle_number|车牌号|只显示后四位|
+|driver_name|司机姓名|只显示姓（例：李师傅）|
+|car_brand|车辆款型名称| |
+
 ## 创建订单
 
 <a name="create"></a>
