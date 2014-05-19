@@ -213,9 +213,9 @@ POST /v2/order
 |start_address|出发详细地点||总部基地详细| 
 |expect_start_longitude|出发地点经度|*|39.955538| 
 |expect_start_latitude|出发地点纬度|*|116.458637| 
-|time|出发时间|*|2013-04-19 11:22:33| 
-|rent_time|使用时长|单位：小时,时租必填|2| 
-|end_position|目的地点|时租小于等于2小时，送机必填|总部基地| 
+|time|出发时间|*，随叫随到可以不填|2013-04-19 11:22:33| 
+|rent_time|使用时长|单位：小时,默认1|2| 
+|end_position|目的地点|送机必填|总部基地| 
 |end_address|目的详细地点||总部基地详细| 
 |expect_end_longitude|目的地点经度|同end_position|39.911093| 
 |expect_end_latitude|目的地点纬度|同end_position|116.373055| 
