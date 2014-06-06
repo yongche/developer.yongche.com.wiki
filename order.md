@@ -175,7 +175,7 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |passenger_name|乘车人姓名| |
 |passenger_number|乘车人数| |
 |passenger_phone|乘车人电话| |
-|total_amount|总费用| |
+|total_amount|总费用|已废弃，费用请参考获取订单费用接口|
 |start_position|出发地点| |
 |start_address|出发详细地址（可选）| |
 |end_position|下车地点| |
