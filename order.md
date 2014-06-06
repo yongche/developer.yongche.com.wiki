@@ -523,7 +523,7 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 |order_amount|应付金额||
 |deposit|已付金额|已废弃|
 |pay_amount|未付金额|已废弃|
-|adjust_fee|调整金额||
+|adjust_fee|调整金额|取值可以为正，也可为负|
 |other_fee|其他费用金额||
 |other_fee_msg|其他费用描述||
 |actual_board_time|实际开始时间|2014-01-02 23:50:34|
