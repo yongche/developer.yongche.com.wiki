@@ -35,8 +35,6 @@ GET /v2/order
 
 |状态码| 含义|
 ----|----
-| -1|无效| 
-| 0|未初始化| 
 | 1|等待用户付款| 
 | 2|等待选择车辆| 
 | 3|等待司机确认| 
@@ -230,7 +228,7 @@ POST /v2/order
 |receipt_user|发票接收人姓名||| 
 |receipt_phone|发票接收人电话||| 
 |msg|客户留言||| 
-|is_asap|是否随叫随到|1表示是随叫随到的订单，0表示是普通订单||
+|is_asap|是否随叫随到|1是随叫随到的订单，0是普通订单||
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|对于yop企业，特殊处理，把乘车人当做订车人接收短信| 
 |ad|第三方的额外信息，对账用，json格式|可选|`{"wid":1}`| 
 |app_trade_no|第三方的订单号，字符串类型，不可重复,用于排除重复订单请求，最好填写|可选|order_12345|
@@ -523,8 +521,8 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 |origin_amount|订单原始金额||
 |coupon_facevalue|优惠金额||
 |order_amount|应付金额||
-|deposit|已付金额||
-|pay_amount|未付金额||
+|deposit|已付金额|已废弃|
+|pay_amount|未付金额|已废弃|
 |adjust_fee|调整金额||
 |other_fee|其他费用金额||
 |other_fee_msg|其他费用描述||
@@ -560,10 +558,10 @@ result: {
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |result|数组，该订单信息| |
-|cancel_order_amount|取消订单应付金额|
-|cancel_deposit|已付金额|
-|cancel_pay_amount|未付金额|
-|cancel_change_amount|退款金额|
+|cancel_order_amount|取消订单应付金额||
+|cancel_deposit|已付金额|已废弃|
+|cancel_pay_amount|未付金额|已废弃|
+|cancel_change_amount|退款金额|已废弃|
 
 ## 按照第三方业务流水号取消订单
 
