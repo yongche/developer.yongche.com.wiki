@@ -174,10 +174,14 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |passenger_number|乘车人数| |
 |passenger_phone|乘车人电话| |
 |total_amount|总费用|已废弃，费用请参考获取订单费用接口|
-|start_position|出发地点| |
-|start_address|出发详细地址（可选）| |
-|end_position|下车地点| |
-|end_address|下车详细地址（可选）| |
+|start_position|出发地点|用户填写的|
+|start_address|出发详细地址|用户填写的|
+|end_position|下车地点|用户填写的|
+|end_address|下车详细地址|用户填写的 |
+|start_longitude|上车地点经度|实际的|
+|start_latitude|上车地点纬度|实际的|
+|end_longitude|下车地点经度|实际的|
+|end_latitude|下车地点纬度|实际的|
 |flight_number|接机航班号| |
 |msg|客户留言(信息发给司机)| |
 |status|订单当前状态| |
