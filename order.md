@@ -330,7 +330,7 @@ GET v2/driver/ getSelectDriver
 
 |名称| 含义|说明|
 ----|----|----|----
-|order_id|订单号||test| 
+|order_id|*订单号||test| 
 |driver_ids|不想获取的司机id列表||23，34| 
 |map_type|地图类型||| 
 
@@ -389,6 +389,196 @@ car_type|车型|经济车型
 car_type_id|车型id|1
 wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了
 wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了
+
+
+## 选择司机
+
+```
+POST v2/driver/decisionDriver
+```
+
+```
+企业帐户中设置为允许用户选司机本接口才可用
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id|*订单号||test| 
+|driver_id|*司机id||34| 
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/driver/decisionDriver
+
+
+#### 返回数据
+
+```
+{
+“code” : 200,
+"msg":"success",
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+code|错误码|200：正确返回 400：发生错误
+msg|描述信息|success
+
+
+## 订单行驶轨迹
+
+```
+GET v2/driver/orderTrack
+```
+
+```
+企业帐户中设置为允许用户选司机本接口才可用
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id|*订单号||test| 
+|map_type|1：百度，2：火星坐标默认值：1||1| 
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/driver/orderTrack
+
+
+#### 返回数据
+
+```
+{
+    "code":200,
+        "msg":" success ",
+        "result":[
+{
+            	" lng":"116.30762686587",
+            	"lat":"39.983928630676",
+            },
+			…
+        ]
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+code|错误码|200：正确返回 400：发生错误
+msg|描述信息|success
+lat|纬度	|39.983928630676
+lng|经度|116.30762686587
+
+
+## 开发票
+
+```
+POST v2/driver/location
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+order_id|*|订单id	200353654
+map_type||地图类型	1：百度，2：火星坐标默认值：1
+	
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/driver/location
+
+
+#### 返回数据
+
+```
+{
+    "code":200,
+    "msg":" success ",
+    "result":{
+            " lng":"116.30762686587",
+            "lat":"39.983928630676"
+    }
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+code|错误码|200：正确返回 400：发生错误
+msg|描述信息|success
+Lat|纬度	|39.983928630676
+Lng|经度	|116.30762686587
+
+
+## 开发票
+
+```
+POST v2/receipt/create
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id|*订单号||test|
+receipt_title|*|发票抬头	**有限公司
+receipt_content|*|发票内容	打车费
+address|*|邮寄地址	
+postcode|*|邮政编码	
+receipt_user|*|发票接收人姓名	
+receipt_phone|*|发票接收人电话	
+amount|*|发票金额	
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/receipt/create
+
+
+#### 返回数据
+
+```
+{
+    "code":200,
+    "msg":" success ",
+}
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+code|错误码|200：正确返回 400：发生错误
+msg|描述信息|success
+
 
 
 ## 取消订单
