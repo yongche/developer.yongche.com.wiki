@@ -189,6 +189,9 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |vehicle_number|车牌号|只显示后四位|
 |driver_name|司机姓名|只显示姓（例：李师傅）|
 |car_brand|车辆款型名称| |
+|regulatepan_reason|调整费用原因| |
+|insure_company|出保公司名称| |
+|insure_number|保单号| |
 
 ## 创建订单
 
