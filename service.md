@@ -369,6 +369,8 @@ http://sandbox.open.yongche.org/v2/cost/estimated
 
 
 ```
+如果不传car_type_id时的返回结果
+```
 {
     "code": 200,
     "msg": "success",
@@ -412,7 +414,7 @@ http://sandbox.open.yongche.org/v2/cost/estimated
         ... 
     ]
 }
-
+```
 
 #### 数据说明
 
