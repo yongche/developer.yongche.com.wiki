@@ -146,7 +146,8 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
           flight_number: "",
           msg: "111111111111",
           status: 2,
-          driver_name: "",
+          driver_id: "",
+         driver_name: "",
           driver_phone: "",
           vehicle_number: "",
           car_brand: ""
@@ -188,6 +189,7 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |flight_number|接机航班号| |
 |msg|客户留言(信息发给司机)| |
 |status|订单当前状态| |
+|driver_id|司机电话| |
 |driver_phone|司机电话| |
 |vehicle_number|车牌号|只显示后四位|
 |driver_name|司机姓名|只显示姓（例：李师傅）|
