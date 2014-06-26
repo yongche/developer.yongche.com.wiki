@@ -369,6 +369,50 @@ http://sandbox.open.yongche.org/v2/cost/estimated
 
 
 ```
+{
+    "code": 200,
+    "msg": "success",
+    "result": [
+        {
+            "car_type_id": 1,
+            "car_type": "经济车型",
+            "description": "伊兰特(4人)速腾等同级车型(4人)",
+            "time_length": 60,
+            "distance": 26,
+            "total_fee": 108,
+            "estimated_price_detail": {
+                "fixed_fee": 0,
+                "time_fee": 30,
+                "kilo_fee": 78,
+                "extra_time_fee": 0,
+                "extra_distance_fee": 0,
+                "night_amount": 0,
+                "kongshi_fee": 0,
+                "airport_service_fee": 0
+            }
+        },
+        {
+            "car_type_id": 2,
+            "car_type": "舒适车型",
+            "description": "帕萨特(4人)雅阁(4人)凯美瑞等同级车型(4人)",
+            "time_length": 60,
+            "distance": 26,
+            "total_fee": 144,
+            "estimated_price_detail": {
+                "fixed_fee": 0,
+                "time_fee": 40,
+                "kilo_fee": 104,
+                "extra_time_fee": 0,
+                "extra_distance_fee": 0,
+                "night_amount": 0,
+                "kongshi_fee": 0,
+                "airport_service_fee": 0
+            }
+        }
+        ... 
+    ]
+}
+
 
 #### 数据说明
 
@@ -376,6 +420,9 @@ http://sandbox.open.yongche.org/v2/cost/estimated
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 msg|提示信息
+car_type_id|车型ID|不传car_type_id时存在
+car_type|车型名称|不传car_type_id时存在
+description|车型简介|不传car_type_id时存在
 time_length|预估时间（秒）
 distance|预估距离（公里）
 total_fee|总费用
