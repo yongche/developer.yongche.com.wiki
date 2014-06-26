@@ -312,6 +312,85 @@ http://sandbox.open.yongche.org/v2/order
 |order_id|订单号||
 
 
+## 获取司机列表
+
+```
+GET v2/driver/ getSelectDriver
+```
+
+```
+企业帐户中设置为允许用户选司机本接口才可用
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id|订单号||test| 
+|driver_ids|不想获取的司机id列表||23，34| 
+|map_type|地图类型||| 
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/driver/getSelectDriver
+
+
+#### 返回数据
+
+```
+
+{
+    code: 200,
+    msg: "OK",
+    result: 
+    {   
+        car_list: 
+        [   
+            {   
+                driver_id: 890,
+                name: "测师傅",
+                score: 5,
+                recent_accepted_count: 29, 
+                is_served: 1,
+                latitude: 39.983928630676,
+                longitude: 116.30762686587,
+                brand: "宝马7", 
+                car_type: "经济车型",
+                car_type_id: 1,
+            }   
+        ],  
+        wait_driver_time_length: 117,
+        wait_user_time_length: 177 
+    }   
+}
+
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+msg|描述信息|success
+driver_id|司机id|890
+name|司机姓名|测师傅
+score|星级|5
+recent_accepted_count|最近接单次数|5
+is_served|是否熟司机|1
+latitude|纬度|39.983928630676
+longitude|经度|116.30762686587
+brand|车辆品牌|宝马7
+car_type|车型|经济车型
+car_type_id|车型id|1
+wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了
+wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了
+
+
 ## 取消订单
 
 ```
