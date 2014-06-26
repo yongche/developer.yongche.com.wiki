@@ -150,6 +150,9 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
           driver_phone: "",
           vehicle_number: "",
           car_brand: ""
+          regulatepan_reason: "",
+          insure_company: "",
+          insure_number: "",
       }
 }
 ```
