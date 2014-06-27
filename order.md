@@ -954,6 +954,9 @@ GET /v2/cost/penalty
 
 http://sandbox.open.yongche.org/v2/cost/penalty?order_id=order_id&access_token=***
 
+作用说明
+
+用于实际取消之前，查询当时取消订单是否需要付费，以及费用多少。取消后的订单实际费用请参考--获得订单计费信息<a name="calculate"></a>
 
 返回数据
 
