@@ -70,8 +70,6 @@ http://sandbox.open.yongche.org/v2/order?access_token=***
              "car_type": "经济车型",
              "expect_start_time": 1401337800,
              "time_length": 3600,
-             "user_id": 3292,
-             "corporate_id": 2148,
              "passenger_name": "111",
              "passenger_number": 4,
              "passenger_phone": "16811865049",
@@ -138,8 +136,6 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
           car_type: "舒适车型",
           expect_start_time: 1388291400,
           time_length: 3600,
-          user_id: 3292,
-          corporate_id: 2148,
           passenger_name: "111",
           passenger_number: 4,
           passenger_phone: "16811865049",
@@ -177,8 +173,6 @@ http://sandbox.open.yongche.org/v2/order/200360167?access_token=***
 |car_type|车型| |
 |expect_start_time|预期上车时间| |
 |time_length|租用时长| |
-|user_id|用户ID| |
-|corporate_id|企业帐户ID| |
 |passenger_name|乘车人姓名| |
 |passenger_number|乘车人数| |
 |passenger_phone|乘车人电话| |
