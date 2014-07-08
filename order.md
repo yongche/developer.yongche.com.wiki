@@ -355,6 +355,8 @@ http://sandbox.open.yongche.org/v2/driver/getSelectDriver
                 brand: "宝马7", 
                 car_type: "经济车型",
                 car_type_id: 1,
+                photo: "http://sanbox.yongche.org/media/get_image.php?media_id=***"
+
             }   
         ],  
         wait_driver_time_length: 117,
@@ -381,6 +383,7 @@ longitude|经度|116.30762686587
 brand|车辆品牌|宝马7
 car_type|车型|经济车型
 car_type_id|车型id|1
+photo|司机头像url|
 wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了
 wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了
 
