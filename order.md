@@ -646,11 +646,6 @@ PUT /v2/order/:order_id
 |passenger_name|乘车人姓名||test| 
 |passenger_phone|乘车人电话||111111111| 
 |passenger_number|乘车人数||| 
-|invoice|是否需要发票||1| 
-|receipt_title|发票抬头||**有限公司| 
-|receipt_content|发票内容||打车费| 
-|address|发票邮寄地址||总部基地| 
-|postcode|邮政编码||100000| 
 
 访问示例 
 
