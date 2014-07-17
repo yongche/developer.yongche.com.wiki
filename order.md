@@ -213,11 +213,11 @@ POST /v2/order
 
 |名称| 含义| 说明(*必填)|举例|校验规则|
 ----|----|----|----|----|
-|city| 城市简码|*|bj|请从服务接口取，否则会报错|
+|city| 城市简码|*|bj|请从服务接口取|
 |type| 产品类型|*|同上|
 |aircode|机场三字码|接送机必填|PEK|请从机场接口取|
 |flight_number|航班号|不是必须，只是记录一下|ca1801| 2位（数字或者字母） + 2-4位（数字）|
-|car_type_id| 车型|*|2| |
+|car_type_id| 车型|*|2|请从服务价格接口取|
 |start_position|出发地点|*|总部基地| |
 |start_address|出发详细地点||总部基地详细| |
 |expect_start_longitude|出发地点经度|*|39.955538| |
@@ -229,9 +229,9 @@ POST /v2/order
 |expect_end_longitude|目的地点经度|同end_position|39.911093| |
 |expect_end_latitude|目的地点纬度|同end_position|116.373055| |
 |passenger_name|乘车人姓名|*|test| |
-|passenger_phone|乘车人电话|*|111111111||
+|passenger_phone|乘车人电话|*|111111111|1[345678][\d]{9}|
 |passenger_number|乘车人数|默认1|2| |
-|invoice|是否需要发票||1|请调用发票，这里准备废弃 |
+|invoice|是否需要发票||1|请调用发票接口，这里准备废弃 |
 |receipt_title|发票抬头|invoice为1必填|**有限公司|同上 |
 |receipt_content|发票内容|invoice为1必填|打车费|同上|
 |address|发票邮寄地址|invoice为1必填|总部基地|同上|
@@ -244,7 +244,6 @@ POST /v2/order
 |ad|第三方的额外信息，对账用，json格式|可选|`{"wid":1}`| |
 |app_trade_no|第三方订单号，字符串，不可重复,用于排除重复订单请求，请尽量填写|可选|order_12345|用之前重复的app_trade_no，会返回之前的易到订单号|
 |dep_date_local|飞机起飞日期，接机产品如果传值，司机可收到航班信息|可选|2014-04-21||
-
 #### 输入参数举例
 
 ```
