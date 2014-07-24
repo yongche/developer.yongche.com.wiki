@@ -193,7 +193,7 @@ end_deadhead_distance_fee: 48897
 
 
 
-## 获得夜间服务费(nightfee)(准备废弃，请勿调用)
+## 获得夜间服务费(nightfee)
 
 ```
 GET /v2/nightfee
