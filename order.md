@@ -481,7 +481,7 @@ lng|经度|116.30762686587
 ## 司机位置
 
 ```
-POST v2/driver/location
+GET v2/driver/location
 ```
 
 是否需要用户授权？
