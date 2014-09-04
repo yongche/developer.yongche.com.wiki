@@ -106,6 +106,7 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 |min_fee|最小起租费用（单位：元)|
 |fee_per_kilometer|每公里钱数|
 |fee_per_hour|每小时钱数|
+|kongshi_distance|空驶距离，超过该公里数，加收空驶费（单位：公里）|
 		
 定价产品：		
 
@@ -122,6 +123,7 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 |fee|固定价格产品固定费用|
 |time_length|定价产品免费时长|
 |distance|固定价格产品包含里程(单位：公里)|
+|kongshi_distance|空驶距离，超过该公里数，加收空驶费（单位：公里）|
 
 #### 数据说明
 
@@ -207,6 +209,7 @@ GET /v2/nightfee
 ----|----|----
 |car_type_id|车型id||
 |city|城市| |
+|type|产品类型| 不传默认1|
 
 访问示例
 
@@ -234,7 +237,8 @@ night_fee: 200
 |code|状态| 200：正确返回  400：发生错误|
 |msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
 |result|数组，返回信息| |
-|night_fee|夜间服务费|单位：元|
+|night_fee|夜间服务费|单位：元/分钟|
+|night_fee_max|夜间服务费最大值|单位：元|
 
 
 
