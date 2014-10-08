@@ -231,13 +231,13 @@ POST /v2/order
 |passenger_name|乘车人姓名|*|test| |
 |passenger_phone|乘车人电话|*|111111111|1[345678][\d]{9}|
 |passenger_number|乘车人数|默认1|2| |
-|invoice|是否需要发票||1|请调用发票接口，这里准备废弃 |
-|receipt_title|发票抬头|invoice为1必填|**有限公司|同上 |
-|receipt_content|发票内容|invoice为1必填|打车费|同上|
-|address|发票邮寄地址|invoice为1必填|总部基地|同上|
-|postcode|邮政编码|invoice为1必填|100000|同上|
-|receipt_user|发票接收人姓名|||同上|
-|receipt_phone|发票接收人电话|||同上|
+|<s>invoice</s>|是否需要发票||1|请调用发票接口，这里准备废弃 |
+|<s>receipt_title</s>|发票抬头|invoice为1必填|**有限公司|同上 |
+|<s>receipt_content</s>|发票内容|invoice为1必填|打车费|同上|
+|<s>address</s>|发票邮寄地址|invoice为1必填|总部基地|同上|
+|<s>postcode</s>|邮政编码|invoice为1必填|100000|同上|
+|<s>receipt_user</s>|发票接收人姓名|||同上|
+|<s>receipt_phone</s>|发票接收人电话|||同上|
 |msg|客户留言||| |
 |is_asap|是否随叫随到|1是随叫随到的订单，0是普通订单|||
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|对于yop企业，特殊处理，把乘车人当做订车人接收短信| |
