@@ -132,7 +132,7 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 |carType|数组，此种产品各种车型的价格| |
 
 
-<s>## 获得电子围栏、空驶费(fence)</s>
+## <s>获得电子围栏、空驶费(fence)</s>
 
 ```
 GET /v2/fence
