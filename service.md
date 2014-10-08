@@ -2,7 +2,7 @@
 
 * [可用服务](service#service)
 * [服务价格](service#price-for-service)
-* [获得电子围栏、空驶费(正在改造，请勿使用)](service#fence)
+* <s>[获得电子围栏、空驶费(正在改造，请勿使用)](service#fence)</s>
 * [获得夜间服务费](service#nightfee)
 * [获得机场信息](service#airport)
 * [费用预估](service#estimated)
