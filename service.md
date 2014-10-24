@@ -304,6 +304,71 @@ result: {
 |terminal_list-lng|航站楼经度||
 |terminal_list-lat|航站楼纬度||
 
+## 获得机场信息(airport)
+
+```
+GET /v2/train
+```
+
+作用：获得城市火车站数据
+
+输入参数
+
+|名称| 含义|说明|举例|
+----|----|----|----
+|map_type|地图类型 1-百度 2-高德 默认 1-百度|*|2|
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/airport?access_token=***
+
+
+返回数据
+
+```
+{
+code: 200,
+msg: "OK",
+result: {
+  bj: {
+      short: "bj",
+      en: "beijing",
+      name: "北京",
+      "train": {
+                "_BJP": {
+                    "lat": 39.905066, 
+                    "lng": 116.427174, 
+                    "name": "北京火车站", 
+                    "terminal_list": "[]"
+                }, 
+                "_BXP": {
+                    "lat": 39.896071, 
+                    "lng": 116.32116, 
+                    "name": "北京西火车站", 
+                    "terminal_list": "[]"
+                }, 
+     }
+},
+...
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误|
+|msg|返回信息说明，正确为 OK, 错误为错误原因说明 |
+|short|城市缩写| |
+|en|城市英文名||
+|name|城市中文名||
+|train|火车站列表||
+|train-name|火车站名||
+|train-lng|火车站经度||
+|train-lat|火车站纬度||
+|terminal_list|目前为空，与airport兼容||
+
+
 ## 预估费用(estimated)<a name="estimated"></a>
 
 ```
