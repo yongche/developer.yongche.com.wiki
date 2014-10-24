@@ -304,7 +304,7 @@ result: {
 |terminal_list-lng|航站楼经度||
 |terminal_list-lat|航站楼纬度||
 
-## 获得机场信息(airport)
+## 获得火车站信息(train)
 
 ```
 GET /v2/train
