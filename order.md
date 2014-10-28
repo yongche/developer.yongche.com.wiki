@@ -370,23 +370,23 @@ http://sandbox.open.yongche.org/v2/driver/getSelectDriver
 #### 数据说明
 
 |字段|含义| 说明|
-----|----|----
-|code|状态| 200：正确返回  400：发生错误
-msg|描述信息|success
-driver_id|司机id|890
-name|司机姓名|测师傅
-score|星级|5
-recent_accepted_count|最近接单次数|5
-is_served|是否熟司机|1
-latitude|纬度|39.983928630676
-longitude|经度|116.30762686587
-brand|车辆品牌|宝马7
-car_type|车型|经济车型
-car_type_id|车型id|1
-is_default_photo|头像不否默认|1：默认，0非默认
-photo|司机头像url|
-wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了
-wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了
+----|----|----|
+|code|状态| 200：正确返回  400：发生错误|
+msg|描述信息|success|
+driver_id|司机id|890|
+name|司机姓名|测师傅|
+score|星级|5|
+recent_accepted_count|最近接单次数|5|
+is_served|是否熟司机|1|
+latitude|纬度|39.983928630676|
+longitude|经度|116.30762686587|
+brand|车辆品牌|宝马7|
+car_type|车型|经济车型|
+car_type_id|车型id|1|
+is_default_photo|头像不否默认|1：默认，0非默认|
+photo|司机头像url||
+wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了|
+wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了|
 
 
 ## 获取订单司机详细信息
@@ -422,7 +422,6 @@ result: {
     gender: "男",
     driving_years: 14,
      star_level: 5,
-    fee_scale: "0.2元/分钟+2.8元/公里",
     brand: "奥迪A4L",
     vehicle_number: "京***654",
     car_setup: "",
@@ -440,21 +439,20 @@ result: {
 #### 数据说明
 
 |字段|含义| 说明|
-----|----|----
+----|----|----|
 |code|状态| 200：正确返回  400：发生错误|
-msg|描述信息|success
-name|司机姓名|测师傅
-gender|司机性别|男
-star_level|星级|5
-driving_years|司机驾龄|5
-fee_scale|车辆收费标准|0.1元/分钟+2.3元/公里
-brand|车型&品牌|丰田RAV4
-vehicle_number|汽车牌照|京***690
-car_setup|车内设施|宝马7
-car_company_name|公司所属|北京威旺宝汽车租赁有限公司
-driver_company_name|司机所属|北京易快行技术服务有限责任公司
-is_default_photo|头像不否默认|1：默认，0非默认
-photo|司机头像url|http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840
+msg|描述信息|success|
+name|司机姓名|测师傅|
+gender|司机性别|男|
+star_level|星级|5|
+driving_years|司机驾龄|5|
+brand|车型&品牌|丰田RAV4|
+vehicle_number|汽车牌照|京***690|
+car_setup|车内设施|宝马7|
+car_company_name|公司所属|北京威旺宝汽车租赁有限公司|
+driver_company_name|司机所属|北京易快行技术服务有限责任公司|
+is_default_photo|头像不否默认|1：默认，0非默认|
+photo|司机头像|url|http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840|
 
 
 ## 选择司机
