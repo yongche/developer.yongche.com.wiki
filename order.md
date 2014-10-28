@@ -353,6 +353,7 @@ http://sandbox.open.yongche.org/v2/driver/getSelectDriver
                 brand: "宝马7", 
                 car_type: "经济车型",
                 car_type_id: 1,
+                is_default_photo: 0,
                 photo: "http://sanbox.yongche.org/media/get_image.php?media_id=***"
 
             }   
@@ -381,9 +382,78 @@ longitude|经度|116.30762686587
 brand|车辆品牌|宝马7
 car_type|车型|经济车型
 car_type_id|车型id|1
+is_default_photo|头像不否默认|1：默认，0非默认
 photo|司机头像url|
 wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了
 wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了
+
+
+## 获取订单司机详细信息
+
+```
+GET v2/driver/info
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----|----
+|order_id|*订单号||test| 
+
+访问示例 
+
+http://sandbox.open.yongche.org/v2/driver/info?order_id=***&access_token=***
+
+
+#### 返回数据
+
+```
+
+{
+code: 200,
+msg: "success",
+result: {
+    name: "易师傅",
+    gender: "男",
+    driving_years: 14,
+     star_level: 5,
+    fee_scale: "0.2元/分钟+2.8元/公里",
+    brand: "奥迪A4L",
+    vehicle_number: "京***654",
+    car_setup: "",
+    car_company_name: "深圳市麟通汽车租赁有限公司",
+    driver_company_name: "北京易快行技术服务有限责任公司",
+    is_default_photo: 0,
+    photo_url:     "http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840",
+    cellphone: "16801010103"
+}
+}
+
+
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+msg|描述信息|success
+name|司机姓名|测师傅
+gender|司机性别|男
+star_level|星级|5
+driving_years|司机驾龄|5
+fee_scale|车辆收费标准|0.1元/分钟+2.3元/公里
+brand|车型&品牌|丰田RAV4
+vehicle_number|汽车牌照|京***690
+car_setup|车内设施|宝马7
+car_company_name|公司所属|北京威旺宝汽车租赁有限公司
+driver_company_name|司机所属|北京易快行技术服务有限责任公司
+is_default_photo|头像不否默认|1：默认，0非默认
+photo|司机头像url|http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840
 
 
 ## 选择司机
