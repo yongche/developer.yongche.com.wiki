@@ -402,7 +402,7 @@ GET v2/driver/info
 输入参数
 
 |名称| 含义|说明|
-----|----|----|----
+----|----|----|
 |order_id|*订单号||test| 
 
 访问示例 
@@ -452,7 +452,7 @@ car_setup|车内设施|宝马7|
 car_company_name|公司所属|北京威旺宝汽车租赁有限公司|
 driver_company_name|司机所属|北京易快行技术服务有限责任公司|
 is_default_photo|头像不否默认|1：默认，0非默认|
-photo|司机头像|url|http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840|
+photo_url|司机头像||http://i1.renxinchang.yongche.org/media/g1%2FM00%2F00%2F00%2FCgAL61P9c2eIW4kaAACVg8JNEfgAAAAAQBgvrcAAJWb013.png?1414476840|
 
 
 ## 选择司机
