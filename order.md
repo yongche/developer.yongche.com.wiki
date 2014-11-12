@@ -13,8 +13,8 @@
 * [修改订单](order#%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)
 * [异常订单接口](order#%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)
 * [查询单一订单费用](order#calculate)
-* <s>[按照第三方业务流水号取消订单]</s>(order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95)
-* <s>[按照第三方业务流水号修改订单]</s>(order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)
+* <s>[按照第三方业务流水号取消订单](order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E5%8F%96%E6%B6%88%E8%AE%A2%E5%8D%95)</s>
+* <s>[按照第三方业务流水号修改订单](order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)</s>
 * [订单推送说明](order#callback)
 * [获得订单取消费用](order#penalty)
 
