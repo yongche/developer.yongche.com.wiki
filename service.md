@@ -162,6 +162,7 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
 {
     "code":200,
     "msg":"OK",
+    "result" {
     "city":"bj",
     "product":"接机",
     "carType":{
@@ -183,6 +184,7 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
             "kongshi_distance":20000,
             "night_service_fee":50
         }
+       }
         //...
     }
 }
