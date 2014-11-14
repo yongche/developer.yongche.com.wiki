@@ -147,7 +147,7 @@ GET /v2/priceNew/:city
 ----|----|---
 |city| 城市|例如bj|
 |type| 产品类型||
-|aircode| 机场三字码|必传|
+|aircode| 机场三字码|接送机必传|
 
 city城市简写可以从[/v2/service](service#service)接口获得
 
