@@ -163,9 +163,9 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
     "code":200,
     "msg":"OK",
     "result" {
-    "city":"bj",
-    "product":"接机",
-    "carType":{
+      "city":"bj",
+      "product":"接机",
+      "carType":{
         "1": {
             "car_type_id":1,
             "name":"经济车型",
