@@ -171,13 +171,17 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
             "brand":"伊兰特,速腾,科鲁兹,本田风范",
             "person_number":4,
             "pic": "http://i2.sandbox.yongche.org/images/app/car/car_2.jpg?1385238319",
-            "min_response_time":1,
-            "min_fee": 50,           
-            "fee":168,
+            "min_response_time":3600,
+            "airport_service_fee":0
+            "min_fee": 50000,           
+            "fee":16800,
             "time_length":1,
-            "distance":40,
-            "fee_per_hour":30,
-            "fee_per_kilometer":3
+            "distance":40000,
+            "fee_per_minute":3000,
+            "fee_per_kilometer":300,
+            "granularity":60,
+            "kongshi_distance":20000,
+            "night_service_fee":50
         }
         //...
     }
