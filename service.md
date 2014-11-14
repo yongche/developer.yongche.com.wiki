@@ -132,6 +132,101 @@ http://sandbox.open.yongche.org/v2/price/bj?type=7&aircode=PEK&access_token=***
 ----|----|----
 |carType|数组，此种产品各种车型的价格| |
 
+```
+
+## 新服务价格(new price for service)
+
+```
+GET /v2/priceNew/:city
+```
+
+输入参数
+
+
+|名称| 含义|说明|
+----|----|---
+|city| 城市|例如bj|
+|type| 产品类型||
+|aircode| 机场三字码|必传|
+
+city城市简写可以从[/v2/service](service#service)接口获得
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=***
+
+
+返回数据
+
+```
+{
+    "code":200,
+    "msg":"OK",
+    "city":"bj",
+    "product":"接机",
+    "carType":{
+        "1": {
+            "car_type_id":1,
+            "name":"经济车型",
+            "brand":"伊兰特,速腾,科鲁兹,本田风范",
+            "person_number":4,
+            "pic": "http://i2.sandbox.yongche.org/images/app/car/car_2.jpg?1385238319",
+            "min_response_time":1,
+            "min_fee": 50,           
+            "fee":168,
+            "time_length":1,
+            "distance":40,
+            "fee_per_hour":30,
+            "fee_per_kilometer":3
+        }
+        //...
+    }
+}
+```
+
+返回数据字段说明
+
+时租产品：         		
+
+|字段|说明|
+----|----
+|car_type_id |车型id|
+|name|车型名字|
+|brand|该车型的车辆类型|
+|person_number|可乘人数|
+|pic|车型图片|
+|min_response_time|最小响应时长（单位：秒）|
+|min_time_length|最小起租时长(单位:秒)|
+|min_fee|最小起租费用（单位：分)|
+|fee_per_kilometer|每公里钱数（单位：分）|
+|fee_per_minute|每分钟钱数（单位：分）|
+|night_service_fee|夜间服务费（单位：分）|
+|kongshi_distance|空驶距离，超过该距离，加收空驶费（单位：米）|
+|airport_service_fee|机场服务费（单位：分）|
+|granularity|计费粒度（单位：分钟）|
+|starting_fee|起步价（单位：分）
+		
+定价产品：		
+
+|字段|说明|
+----|----
+|car_type_id  |车型id|
+|name|车型名字|
+|brand|该车型的车辆类型|
+|person_number|可乘人数|
+|pic|车型图片|
+|min_response_time|最小响应时长(单位:秒)	|
+|fee_per_kilometer|每公里钱数（单位：分）|
+|fee_per_minute|每分钟钱数(单位：分)|
+|fee|固定价格产品固定费用（单位:分）|
+|time_length|定价产品免费时长（单位：秒）|
+|distance|固定价格产品包含里程(单位：米)|
+|kongshi_distance|空驶距离，超过该距离，加收空驶费（单位：米）|
+|night_service_fee|夜间服务费（单位：分）|
+|airport_service_fee|机场服务费（单位：分）|
+|min_fee|最低消费金额（单位：分）|
+|granularity|计费粒度（单位：分钟）|
+
 
 ## <s>获得电子围栏、空驶费(fence)</s>
 
