@@ -347,7 +347,7 @@ http://sandbox.open.yongche.org/v2/driver/getSelectDriver
                 driver_id: 890,
                 name: "测师傅",
                 score: 5,
-                recent_accepted_count: 29, 
+                good_comment_rate: 98, 
                 is_served: 1,
                 latitude: 39.983928630676,
                 longitude: 116.30762686587,
