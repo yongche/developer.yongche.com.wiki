@@ -376,7 +376,7 @@ msg|描述信息|success|
 driver_id|司机id|890|
 name|司机姓名|测师傅|
 score|星级|5|
-recent_accepted_count|最近接单次数|5|
+good_comment_rate|司机好评率百度比|98|
 is_served|是否熟司机|1|
 latitude|纬度|39.983928630676|
 longitude|经度|116.30762686587|
