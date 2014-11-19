@@ -210,7 +210,7 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
 |night_service_fee|夜间服务费（单位：分）|
 |kongshi_distance|空驶距离，超过该距离，加收空驶费（单位：米）|
 |airport_service_fee|机场服务费（单位：分）|
-|granularity|计费粒度（单位：分钟）|
+|granularity|计费粒度（单位：秒）|
 |starting_fee|起步价（单位：分）
 		
 定价产品：		
@@ -232,7 +232,7 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
 |night_service_fee|夜间服务费（单位：分）|
 |airport_service_fee|机场服务费（单位：分）|
 |min_fee|最低消费金额（单位：分）|
-|granularity|计费粒度（单位：分钟）|
+|granularity|计费粒度（单位：秒）|
 
 
 ## <s>获得电子围栏、空驶费(fence)</s>
