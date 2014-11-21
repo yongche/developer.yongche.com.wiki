@@ -1,7 +1,7 @@
 # 服务和车辆接口
 
 * [可用服务](service#service)
-* [服务价格](service#price-for-service)
+* [服务价格(准备废弃，请使用新服务价格接口)](service#price-for-service)
 * [新服务价格](service#new-price-for-service)
 * <s>[获得电子围栏、空驶费(正在改造，请勿使用)](service#fence)</s>
 * [获得夜间服务费](service#nightfee)
