@@ -872,7 +872,7 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 |actual_off_time|实际结束时间|2014-01-03 00:58:24|
 |actual_car_type|车辆品牌|GL8|
 |time_length_minute|实际计费分钟|（单位：分钟）新增|
-|extra_length_minute|实际超出分钟|（单位：分钟）新增|
+|extra_time_minute|实际超出分钟|（单位：分钟）新增|
 |fee_per_minute|分钟单价|（单位：元）新增|
 
 ####  第二种情况：订单已经取消
