@@ -712,7 +712,7 @@ PUT /v2/order/:order_id
 
 |名称| 含义|说明|
 ----|----|----|----
-|passenger_name|乘车人姓名||test| 
+|passenger_name|乘车人姓名||test 最大长度utf8 30| 
 |passenger_phone|乘车人电话||111111111| 
 |passenger_number|乘车人数||| 
 
@@ -758,7 +758,7 @@ POST /v2/order/abnormal/:order_id
 |名称| 含义| 说明|举例| 
 ----|----|----|----| 
 |abnormal_mark|订单异常状态|2： 客户设置的异常|2| 
-|abnormal_msg|异常原因||空驶公里数异常| 
+|abnormal_msg|异常原因||空驶公里数异常(最大长度utf8 200)| 
 
 访问示例
 
