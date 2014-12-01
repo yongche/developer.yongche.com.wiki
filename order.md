@@ -219,17 +219,17 @@ POST /v2/order
 |aircode|机场三字码|接送机必填|PEK|请从机场接口取|
 |flight_number|航班号|不是必须，只是记录一下|ca1801| 2位（数字或者字母） + 2-4位（数字）|
 |car_type_id| 车型|*|2|请从服务价格接口取|
-|start_position|出发地点|*|总部基地| |
-|start_address|出发详细地点||总部基地详细| |
+|start_position|出发地点|*|总部基地| 最大长度 utf8 240|
+|start_address|出发详细地点||总部基地详细| 最大长度 utf8 240|
 |expect_start_longitude|出发地点经度|*|39.955538| |
 |expect_start_latitude|出发地点纬度|*|116.458637| |
 |time|出发时间|*，随叫随到可以不填|2013-04-19 11:22:33|时间格式如前面举例，其他格式会报错|
 |rent_time|使用时长|单位：小时,默认1|2| |
-|end_position|目的地点|送机必填|总部基地| |
-|end_address|目的详细地点||总部基地详细| |
+|end_position|目的地点|送机必填|总部基地|最大长度 utf8 100 |
+|end_address|目的详细地点||总部基地详细|最大长度 utf8 100 |
 |expect_end_longitude|目的地点经度|同end_position|39.911093| |
 |expect_end_latitude|目的地点纬度|同end_position|116.373055| |
-|passenger_name|乘车人姓名|*|test| |
+|passenger_name|乘车人姓名|*|test| 最大长度 utf8 30|
 |passenger_phone|乘车人电话|*|111111111|1[345678][\d]{9}|
 |passenger_number|乘车人数|默认1|2| |
 |<s>invoice</s>|是否需要发票||1|请调用发票接口，这里准备废弃 |
@@ -239,7 +239,7 @@ POST /v2/order
 |<s>postcode</s>|邮政编码|invoice为1必填|100000|同上|
 |<s>receipt_user</s>|发票接收人姓名|||同上|
 |<s>receipt_phone</s>|发票接收人电话|||同上|
-|msg|客户留言||| |
+|msg|客户留言||| 最大长度 utf8 30|
 |is_asap|是否随叫随到|1是随叫随到的订单，0是普通订单|||
 |sms_type|是否给乘车人短信|1：发短信  0：不发短信|对于yop企业，特殊处理，把乘车人当做订车人接收短信| |
 |ad|第三方的额外信息，对账用，json格式|可选|`{"wid":1}`| |
