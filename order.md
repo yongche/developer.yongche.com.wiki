@@ -349,6 +349,7 @@ http://sandbox.open.yongche.org/v2/driver/getSelectDriver
                 name: "测师傅",
                 score: 5,
                 good_comment_rate: 98, 
+                unittime_complete_count: 112,
                 is_served: 1,
                 latitude: 39.983928630676,
                 longitude: 116.30762686587,
@@ -378,6 +379,7 @@ driver_id|司机id|890|
 name|司机姓名|测师傅|
 score|星级|5|
 good_comment_rate|司机好评率百度比|98|
+unittime_complete_count|月完成订单数|112|
 is_served|是否熟司机|1|
 latitude|纬度|39.983928630676|
 longitude|经度|116.30762686587|
@@ -426,6 +428,7 @@ result: {
     brand: "奥迪A4L",
     vehicle_number: "京***654",
     car_setup: "",
+    unittime_complete_count：112,
     car_company_name: "深圳市麟通汽车租赁有限公司",
     driver_company_name: "北京易快行技术服务有限责任公司",
     is_default_photo: 0,
@@ -451,6 +454,7 @@ driving_years|司机驾龄|5|
 brand|车型&品牌|丰田RAV4|
 vehicle_number|汽车牌照|京***690|
 car_setup|车内设施|宝马7|
+unittime_complete_count|月完成订单数|112|
 car_company_name|公司所属|北京威旺宝汽车租赁有限公司|
 driver_company_name|司机所属|北京易快行技术服务有限责任公司|
 is_default_photo|头像不否默认|1：默认，0非默认|
