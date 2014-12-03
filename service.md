@@ -228,7 +228,7 @@ http://sandbox.open.yongche.org/v2/priceNew/bj?type=7&aircode=PEK&access_token=*
 |fee|固定价格产品固定费用（单位:分）|
 |time_length|定价产品免费时长（单位：秒）|
 |distance|固定价格产品包含里程(单位：米)|
-|kongshi_distance|空驶距离，超过该距离，加收空驶费（单位：米）|
+|kongshi_distance|空驶距离，超过该距离，加收长途行驶费（单位：米）|
 |night_service_fee|夜间服务费（单位：分）|
 |airport_service_fee|机场服务费（单位：分）|
 |min_fee|最低消费金额（单位：分）|
