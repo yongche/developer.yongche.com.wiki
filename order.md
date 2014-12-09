@@ -388,8 +388,8 @@ car_type|车型|经济车型|
 car_type_id|车型id|1|
 is_default|头像不否默认|1：默认，0非默认|
 photo|司机头像url||
-wait_driver_time_length|司机接单剩余的时间|-1 表示超过司机接单时间了|
-wait_user_time_length|用户选择司机剩余的时间	|-1 表示用户/系统已经决策过了|
+wait_driver_time_length|司机接单剩余时间|0表示派单完成，-1表示超过司机接单时间了|
+wait_user_time_length|用户选择司机剩余时间	|-1 表示用户/系统已经决策过了|
 
 
 ## 获取订单司机详细信息
