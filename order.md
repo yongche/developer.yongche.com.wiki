@@ -614,7 +614,7 @@ POST v2/receipt/create
 
 |名称| 含义|说明|
 ----|----|----|----
-|order_id|*订单号|已废弃|test|
+|order_id|订单号|已废弃|test|
 receipt_title|*|发票抬头	**有限公司
 receipt_content|*|发票内容	打车费
 address|*|邮寄地址	
