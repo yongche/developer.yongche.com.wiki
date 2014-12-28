@@ -614,14 +614,14 @@ POST v2/receipt/create
 
 |名称| 含义|说明|
 ----|----|----|----
-|order_id|*订单号||test|
+|order_id|*订单号|已废弃|test|
 receipt_title|*|发票抬头	**有限公司
 receipt_content|*|发票内容	打车费
 address|*|邮寄地址	
 postcode|*|邮政编码	
 receipt_user|*|发票接收人姓名	
 receipt_phone|*|发票接收人电话	
-amount|*|发票金额	
+amount|*|发票金额不能小于50	
 
 访问示例 
 
