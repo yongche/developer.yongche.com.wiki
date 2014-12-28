@@ -635,7 +635,7 @@ GET /v2/driver/nearbycarcount
 
 访问示例
 
-http://sandbox.open.yongche.org/v2/nearbycarcount?access_token=
+http://sandbox.open.yongche.org/v2/driver/nearbycarcount?access_token=
 
 
 返回数据
