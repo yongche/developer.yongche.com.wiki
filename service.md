@@ -617,7 +617,7 @@ airport_service_fee|机场服务费
 
 
 
-## 获得附近车辆数(nearbyCarCount)
+## 获得附近车辆数(nearbycarcount)
 
 ```
 GET /v2/driver/nearbycarcount
@@ -626,12 +626,11 @@ GET /v2/driver/nearbycarcount
 
 
 名称| 含义| 说明(*必填)|举例|校验规则|
-----|----|---
 |car_type_ids||车型，如果多用豆号分隔，为空为所有车型|1,2,3|
 |city| 城市简码|*|bj|请从服务接口取|
 |lng|出发地点经度|*|39.955538| |
 |lat|出发地点纬度|*|116.458637| |
-|map_type|1：百度，2：火星坐标默认值：1||1| 
+|map_type|1：百度，2：火星坐标默认值：1||1||
 
 
 访问示例
