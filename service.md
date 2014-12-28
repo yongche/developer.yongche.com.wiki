@@ -8,7 +8,7 @@
 * [获得机场信息](service#airport)
 * [获得火车站信息](service#train)
 * [费用预估](service#estimated)
-* [获得附近车辆数](service#nearbyCarCount)
+* [获得附近车辆数](service#nearbycarcount)
 
 
 ## 可用服务(service)
