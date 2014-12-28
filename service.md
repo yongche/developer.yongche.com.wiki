@@ -8,6 +8,7 @@
 * [获得机场信息](service#airport)
 * [获得火车站信息](service#train)
 * [费用预估](service#estimated)
+* [获得附近车辆数](service#nearbyCarCount)
 
 
 ## 可用服务(service)
@@ -613,3 +614,38 @@ extra_distance_fee|超公里费
 night_amount|夜间服务费
 kongshi_fee|空驶费
 airport_service_fee|机场服务费
+
+
+
+## 获得附近车辆数(nearbyCarCount)
+
+```
+GET /v2/driver/nearbycarcount
+```
+输入参数
+
+
+名称| 含义| 说明(*必填)|举例|校验规则|
+----|----|---
+|car_type_ids||车型，如果多用豆号分隔，为空为所有车型|1,2,3|
+|city| 城市简码|*|bj|请从服务接口取|
+|lng|出发地点经度|*|39.955538| |
+|lat|出发地点纬度|*|116.458637| |
+|map_type|1：百度，2：火星坐标默认值：1||1| 
+
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/nearbycarcount?access_token=
+
+
+返回数据
+
+```
+{
+    "code":200,
+    "msg":"OK",
+    "result":{
+        "count":"89"
+    }
+}
