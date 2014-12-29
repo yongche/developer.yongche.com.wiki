@@ -617,10 +617,10 @@ airport_service_fee|机场服务费
 
 
 
-## 获得附近车辆数(nearbycarcount)<a name="nearbycarcount"></a>
+## 获得附近车辆数(nearbyCarCount)<a name="nearbycarcount"></a>
 
 ```
-GET /v2/driver/nearbycarcount
+GET /v2/driver/nearbyCarCount
 ```
 输入参数
 
@@ -635,7 +635,7 @@ GET /v2/driver/nearbycarcount
 
 访问示例
 
-http://sandbox.open.yongche.org/v2/driver/nearbycarcount?access_token=
+http://sandbox.open.yongche.org/v2/driver/nearbyCarCount?access_token=
 
 
 返回数据
