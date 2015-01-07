@@ -1097,7 +1097,7 @@ http://sandbox.open.yongche.org/v2/commentTags&access_token=***
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |msg|提示信息
-|result|数组，该订单信息
+|result|数组
 |comment_tag_id|标签id||
 |conflict_tag_id|与comment_tag_id互斥|与comment_tag_id不能同时选中|
 |tag_text|标签文字|
