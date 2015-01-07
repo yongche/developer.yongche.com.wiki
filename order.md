@@ -1103,3 +1103,46 @@ http://sandbox.open.yongche.org/v2/commentTags&access_token=***
 |tag_text|标签文字|
 |type|标签性质|1 正面，-1　负面|
 |rank|排序
+
+## 获得评价标签<a name="comment"></a>
+```
+POST /v2/comment
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+|order_id|订单好|必填
+|content|评价文本内容|utf8最大300，非必填
+|comment_tag_id|一个或多个标签id（逗号分割）|
+|score|评分（１－５）|score,comment_tag_id必有其一
+访问示例
+
+http://sandbox.open.yongche.org/v2/comment
+
+作用说明
+
+提交评价结果
+
+返回数据
+
+```
+{
+
+“code” : 200,
+
+"msg":"success",
+
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|msg|提示信息
