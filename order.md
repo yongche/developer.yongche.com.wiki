@@ -1116,6 +1116,7 @@ POST /v2/comment
 输入参数
 
 |名称| 含义|说明|
+----|----|----
 |order_id|订单好|必填
 |content|评价文本内容|utf8最大300，非必填
 |comment_tag_id|一个或多个标签id（逗号分割）|
