@@ -17,7 +17,8 @@
 * <s>[按照第三方业务流水号修改订单](order#%E6%8C%89%E7%85%A7%E7%AC%AC%E4%B8%89%E6%96%B9%E4%B8%9A%E5%8A%A1%E6%B5%81%E6%B0%B4%E5%8F%B7%E4%BF%AE%E6%94%B9%E8%AE%A2%E5%8D%95)</s>
 * [订单推送说明](order#callback)
 * [获得订单取消费用](order#penalty)
-
+* [获取评价标签](order#commentTag)
+* [提交评价](order#comment)
 
 ## 获得订单列表 
 
@@ -1047,3 +1048,58 @@ http://sandbox.open.yongche.org/v2/cost/penalty?order_id=order_id&access_token=*
 |allow_cancel|是否允许取消 0：不允许、1：允许
 |cancel_order_amount|取消订单罚金金额
 |state|罚金的说明
+
+## 获得评价标签<a name="commentTag"></a>
+```
+GET /v2/commentTag
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/commentTags&access_token=***
+
+作用说明
+
+获得评价标签
+
+返回数据
+
+```
+{
+
+“code” : 200,
+
+"msg":"success",
+
+“result”: {
+
+"1":{"comment_tag_id":1,"conflict_tag_id":2,"tag_text":准时到达,"type":1,"rank":1},
+
+"2":{"comment_tag_id":2,"package_fee":1,"tag_text":迟到,"type":-1,"rank":10},
+
+}
+
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|msg|提示信息
+|result|数组，该订单信息
+|comment_tag_id|标签id||
+|conflict_tag_id|与comment_tag_id互斥|与comment_tag_id不能同时选中|
+|tag_text|标签文字|
+|type|标签性质|1 正面，-1　负面|
+|rank|排序
