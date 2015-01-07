@@ -1117,9 +1117,9 @@ POST /v2/comment
 
 |名称| 含义|说明|
 ----|----|----
-|order_id|订单好|必填
+|order_id|订单号|必填
 |content|评价文本内容|utf8最大300，非必填
-|comment_tag_id|一个或多个标签id（逗号分割）|
+|comment_tag_id|一个或多个标签id（逗号分割）|例如:1,3
 |score|评分（１－５）|score,comment_tag_id必有其一
 访问示例
 
