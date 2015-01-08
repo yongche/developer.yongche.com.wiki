@@ -490,10 +490,10 @@ POST /v2/cost/estimated
 |type| 产品类型|*|7| 
 |aircode|机场三字码，接送机必传，接机则传到达机场三字码、送机则传起飞机场三字码接送机必填||PEK| 
 |car_type_id| 车型|*|2|
-|expect_start_longitude|出发地点经度|*|39.955538| 
-|expect_start_latitude|出发地点纬度|*|116.458637|
-|expect_end_longitude|目的地点经度|*|39.911093| 
-|expect_end_latitude|目的地点纬度|*|116.373055|  
+|expect_start_longitude|出发地点经度|*|116.458637| 
+|expect_start_latitude|出发地点纬度|*|39.955538|
+|expect_end_longitude|目的地点经度|*|116.373055| 
+|expect_end_latitude|目的地点纬度|*|39.911093|  
 |time|开始时间|*|2013-04-19 11:22:33| 
 |rent_time|使用时长 单位：小时,时租必填||2|
 |map_type|地图类型 1-百度 2-高德 默认 1-百度|*|2|
