@@ -37,7 +37,7 @@ POST /v2/oauth/access_token
 ----|----|----|----
 |client_id|yes|string|申请应用时分配的AppKey|
 |client_secret|yes|string|申请应用时分配的AppSecret|
-|grant_type|yes|string|请求类型，需要用户授权时填写authorization_code，不需要时填写client_credentials|
+|grant_type|yes|string|请求类型，需要用户授权时填写authorization_code，不需要时填写client_credentials,刷新token填写refresh_token|
 
 当grant_type为authorization_code时
 
@@ -55,6 +55,35 @@ $params = array(
     "grant_type"    => "authorization_code",
     "code"          => "thisiscode",
     "redirect_uri"  => "http://redirect-uri",
+);
+```
+
+返回结果
+
+```
+{
+    "access_token":"kxsxcMxFJXFTR5chUe8zOC7rytFd4YeiO2N3wOqC",
+    "refresh_token":"ssfsdfxsxcMxFJXFTR5chUe8zOC7rytFd4YeiO2",
+    "token_type":"bearer",
+    "expires":1363751128,
+    "expires_in":3600
+}
+```
+
+当grant_type为refresh_token时
+
+|参数名|必选|类型|说明|
+----|----|----|----
+|refresh_token|yes|string|refresh_token|
+
+以php的请求代码为例
+
+```
+$params = array(                                                                  
+    "client_id"     => "test",
+    "client_secret" => "test",
+    "grant_type"    => "refresh_token",
+    "refresh_token"          => "*****",
 );
 ```
 
