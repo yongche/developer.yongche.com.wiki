@@ -220,14 +220,14 @@ POST /v2/order
 |car_type_id| 车型|*|2|请从服务价格接口取|
 |start_position|出发地点|*|总部基地| 最大长度 utf8 100|
 |start_address|出发详细地点||总部基地详细| 最大长度 utf8 100|
-|expect_start_longitude|出发地点经度|*|39.955538| |
-|expect_start_latitude|出发地点纬度|*|116.458637| |
+|expect_start_longitude|出发地点经度|*|116.458637| |
+|expect_start_latitude|出发地点纬度|*|39.955538| |
 |time|出发时间|*，随叫随到可以不填|2013-04-19 11:22:33|时间格式如前面举例，其他格式会报错|
 |rent_time|使用时长|单位：小时,默认1|2| |
 |end_position|目的地点|送机必填|总部基地|最大长度 utf8 100 |
 |end_address|目的详细地点||总部基地详细|最大长度 utf8 100 |
-|expect_end_longitude|目的地点经度|同end_position|39.911093| |
-|expect_end_latitude|目的地点纬度|同end_position|116.373055| |
+|expect_end_longitude|目的地点经度|同end_position|116.373055| |
+|expect_end_latitude|目的地点纬度|同end_position|39.911093| |
 |passenger_name|乘车人姓名|*|test| 最大长度 utf8 30|
 |passenger_phone|乘车人电话|*|111111111|1[345678][\d]{9}|
 |passenger_number|乘车人数|默认1|2| |
