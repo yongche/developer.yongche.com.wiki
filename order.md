@@ -991,8 +991,7 @@ PUT /v2/order/app/:app_trade_no
 
 合作方返回数据格式
 
-例子：
-result:{"code":200,"msg":"OK"}
+例子：{"code":200,"msg":"OK"}
 #### 数据说明
 
 |字段|含义| 说明|
