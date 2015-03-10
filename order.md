@@ -974,7 +974,7 @@ PUT /v2/order/app/:app_trade_no
 
 |id|订单状态| 加推字段|说明|
 ----|----|----|----|
-|1)|服务结束|abnormal|异常状态|
+|1)|服务结束|abnormal|异常状态 详见“异常状态说明” 表|
 |2)|取消|reason_id|合作方取消全部是100，易到取消为实际原因id|
 |3)|调整金额|adjust_flag = 1 & abnormal||
 |4)|扣款|withdraw_flag = 1||
