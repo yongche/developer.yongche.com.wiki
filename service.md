@@ -56,7 +56,7 @@ GET /v2/price/:city
 ----|----|---
 |city| 城市|例如bj|
 |type| 产品类型||
-|aircode| 机场三字码|不传-取接送机里面价格最低的，传了-就按照实际的|
+|aircode| 机场三字码|接送机必传|
 
 city城市简写可以从[/v2/service](service#service)接口获得
 
