@@ -325,7 +325,7 @@ GET v2/driver/ getSelectDriver
 ----|----|----|----
 |order_id|*订单号||test| 
 |driver_ids|不想获取的司机id列表||23，34| 
-|map_type|地图类型||| 
+|map_type|1：百度，2：火星 3-谷歌 默认值：1||| 
 
 访问示例 
 
@@ -518,7 +518,7 @@ GET v2/driver/orderTrack
 |名称| 含义|说明|
 ----|----|----|----
 |order_id|*订单号||test| 
-|map_type|1：百度，2：火星坐标默认值：1||1| 
+|map_type|1：百度，2：火星 3-谷歌 默认值：1||1| 
 
 访问示例 
 
@@ -567,7 +567,7 @@ GET v2/driver/location
 |名称| 含义|说明|
 ----|----|----|----
 order_id|*|订单id	200353654
-map_type||地图类型	1：百度，2：火星坐标默认值：1
+map_type||1：百度，2：火星 3-谷歌 默认值：1
 	
 
 访问示例 
