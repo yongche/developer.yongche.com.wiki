@@ -483,6 +483,7 @@ POST v2/driver/decisionDriver
 ----|----|----|----
 |order_id|*订单号||test| 
 |driver_id|*司机id||34| 
+|third_party_coupon|优惠券金额|100|||
 
 访问示例 
 
