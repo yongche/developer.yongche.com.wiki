@@ -48,11 +48,12 @@ http://sandbox.open.yongche.org/v2/service?access_token=
 
 |字段|说明|
 ----|----
-|short|城市名称|
-|||
-|||
-|||
-|||
+|short|城市中文拼音简称|
+|en|城市英文简称|
+|name|城市中文名称|
+|support_face_pay|是否支持当面付|
+|is_oversea|是否海外城市|
+|product_list|当前城市支持的产品类型|
 
 ## 服务价格(price for service)<a name="price-for-service"></a>
 
