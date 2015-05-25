@@ -31,6 +31,8 @@ http://sandbox.open.yongche.org/v2/service?access_token=
         "bj":{
             "short":"bj",
             "en":"beijing",
+            "support_face_pay": 1,
+            "is_oversea": 0,
             "name":"北京",
             "product_list":{
                 "7":"接机",
@@ -42,6 +44,15 @@ http://sandbox.open.yongche.org/v2/service?access_token=
         }
 }
 ```
+返回数据字段说明
+
+|字段|说明|
+----|----
+|short|城市名称|
+|||
+|||
+|||
+|||
 
 ## 服务价格(price for service)<a name="price-for-service"></a>
 
