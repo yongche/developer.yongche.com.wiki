@@ -720,6 +720,7 @@ PUT /v2/order/:order_id
 |passenger_name|乘车人姓名||test 最大长度utf8 30| 
 |passenger_phone|乘车人电话||111111111| 
 |passenger_number|乘车人数||| 
+|coupon_name|优惠券标签|例‘易到百度xxx优惠券’|||
 
 访问示例 
 
