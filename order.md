@@ -613,9 +613,9 @@ POST v2/receipt/create
 
 输入参数
 
-|名称| 含义|说明|
+|名称| 是否必传|说明|
 ----|----|----|----
-|order_id|订单号|已废弃|test|
+|order_id||已废弃|test|
 receipt_title|*|发票抬头	**有限公司
 receipt_content|*|发票内容	打车费
 province||省
