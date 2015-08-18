@@ -618,7 +618,10 @@ POST v2/receipt/create
 |order_id|订单号|已废弃|test|
 receipt_title|*|发票抬头	**有限公司
 receipt_content|*|发票内容	打车费
-address|*|邮寄地址	
+province||省
+city||城市
+county ||区、县
+address|*|如果传了province、city、county参数，address为省、市、区县后的详细地址 如 XX路XX号。否则应该传完整地址	
 postcode|*|邮政编码	
 receipt_user|*|发票接收人姓名	
 receipt_phone|*|发票接收人电话	
