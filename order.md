@@ -1220,9 +1220,9 @@ http://sandbox.open.yongche.org/v2/workorder/order
 |workorder_id|工单ID
 
 
-## 提交工单（开发中）<a name="workorder"></a>
+## 查询工单（开发中）<a name="workorder"></a>
 ```
-POST /v2/workorder/order
+GET /v2/workorder/order
 ```
 
 是否需要用户授权？
@@ -1231,7 +1231,7 @@ POST /v2/workorder/order
 
 输入参数
 |字段|含义| 说明|
-----|----|----
+|----|----|----|
 |workorder_id|工单ID
 
 
