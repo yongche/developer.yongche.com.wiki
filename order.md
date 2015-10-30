@@ -1183,8 +1183,8 @@ POST /v2/workorder/order
 |order_amount|订单总金额|必填
 |complained_time|投诉时间|必填
 |level|紧急程度|0：正常，1：紧急，2：加急
-|work_order_type_id|工单类型ID，例：1|必填
-|work_order_type_detail_id|工单详情ID，例：3|必填
+|work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1|必填
+|work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3|必填
 |content|投诉内容|必填
 
 访问示例
@@ -1218,3 +1218,61 @@ http://sandbox.open.yongche.org/v2/workorder/order
 |msg|提示信息
 |result|返回内容
 |workorder_id|工单ID
+
+
+## 获取工单分类（开发中）<a name="workorder/classify"></a>
+```
+GET /v2/workorder/classify
+```
+
+是否需要用户授权？
+
+是
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/workorder/classify
+
+作用说明
+
+获取工单分类
+
+返回数据
+
+```
+{
+
+“code” : 200,
+
+"msg":"success",
+
+"result":{
+        '1': {
+            classify_id:1,
+            classify_name:'费用争议',
+            detail_list:{
+                   '1':'附加费用，长途长途费',
+                   '2':'额外费用请客户联系司机支付',
+                   '3':'时间里程疑义',
+            },
+        '2': {
+            classify_id:2,
+            classify_name:'发票类问题',
+            detail_list:{
+                   '1':'查询发票信息',
+                   '2':'开具发票',
+            },
+         ......
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|msg|提示信息
+|result|返回内容
+|classify_id|一级分类ID
+|classify_name|一级分类名称
+|detail_list|二级分类列表
