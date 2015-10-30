@@ -1242,7 +1242,7 @@ http://sandbox.open.yongche.org/v2/workorder/order
 
 作用说明
 
-提交工单
+查询工单
 
 返回数据
 
@@ -1265,16 +1265,18 @@ http://sandbox.open.yongche.org/v2/workorder/order
 |code|状态| 200：正确返回  400：发生错误
 |msg|提示信息
 |result|返回内容
-|workorder_id|易到订单号|必填
-|order_id|易到订单号|必填
-|user_name|客户姓名|必填
-|user_phone|手机号|必填
-|order_amount|订单总金额|必填
-|complained_time|投诉时间|必填
+|workorder_id|易到工单号
+|status|处理状态，0：未处理，1：已处理
+|reply|回复内容
+|order_id|易到订单号
+|user_name|客户姓名
+|user_phone|手机号
+|order_amount|订单总金额
+|complained_time|投诉时间
 |level|紧急程度|0：正常，1：紧急，2：加急
-|work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1|必填
-|work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3|必填
-|content|投诉内容|必填
+|work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1
+|work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3
+|content|投诉内容
 ## 获取工单分类（开发中）<a name="workorder/classify"></a>
 ```
 GET /v2/workorder/classify
