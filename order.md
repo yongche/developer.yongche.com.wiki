@@ -1337,3 +1337,38 @@ http://sandbox.open.yongche.org/v2/workorder/classify
 |classify_id|一级分类ID
 |classify_name|一级分类名称
 |detail_list|二级分类列表
+
+
+## 催单（开发中）
+```
+GET /v2/workorder/urge
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|workorder_id| 工单ID
+
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/workorder/urge
+
+作用说明
+
+催单
+
+返回数据
+
+```
+{
+
+“code” : 200,
+
+"msg":"success"
+}
