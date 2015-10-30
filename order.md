@@ -1254,7 +1254,10 @@ http://sandbox.open.yongche.org/v2/workorder/order
 "msg":"success",
 
 "result":{
-               'workorder_id':'111'
+               'workorder_id':'111',
+               'status':1,
+               'reply':'退一赔一',
+               ......
          }
 }
 ```
