@@ -225,7 +225,7 @@ POST /v2/order
 |rent_time|使用时长|单位：小时,默认1|2| |
 |end_position|目的地点|送机必填|总部基地|最大长度 utf8 100 |
 |end_address|目的详细地点||总部基地详细|最大长度 utf8 100 |
-|map_type|坐标类型||1：百度，2：火星 3-谷歌 默认值：1|
+|map_type|坐标类型|1：百度，2：火星 3-谷歌 默认值：1|
 |expect_end_longitude|目的地点经度|同end_position|116.373055| |
 |expect_end_latitude|目的地点纬度|同end_position|39.911093| |
 |passenger_name|乘车人姓名|*|test| 最大长度 utf8 30|
