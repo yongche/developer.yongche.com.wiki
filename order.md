@@ -1162,3 +1162,58 @@ http://sandbox.open.yongche.org/v2/comment
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
 |msg|提示信息
+
+## 提交工单（开发中）<a name="workorder"></a>
+```
+POST /v2/workorder/order
+```
+
+是否需要用户授权？
+
+是
+
+输入参数
+
+|名称| 含义|说明|
+----|----|----
+|order_id|易到订单号|必填
+|user_name|客户姓名|必填
+|user_phone|手机号|必填
+|order_amount|订单总金额|必填
+|complained_time|投诉时间|必填
+|level|紧急程度|0：正常，1：紧急，2：加急
+|work_order_type_id|工单类型ID，例：1|必填
+|work_order_type_detail_id|工单详情ID，例：3|必填
+|content|投诉内容|必填
+
+访问示例
+
+http://sandbox.open.yongche.org/v2/workorder/order
+
+作用说明
+
+提交工单
+
+返回数据
+
+```
+{
+
+“code” : 200,
+
+"msg":"success",
+
+"result":{
+               'workorder_id':'111'
+         }
+}
+```
+
+#### 数据说明
+
+|字段|含义| 说明|
+----|----|----
+|code|状态| 200：正确返回  400：发生错误
+|msg|提示信息
+|result|返回内容
+|workorder_id|工单ID
