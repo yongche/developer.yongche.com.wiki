@@ -1182,7 +1182,6 @@ POST /v2/workorder/order
 |user_name|客户姓名|必填
 |user_phone|手机号|必填
 |order_amount|订单总金额|必填
-|complained_time|投诉时间|必填
 |level|紧急程度|0：正常，1：紧急，2：加急
 |work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1|必填
 |work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3|必填
