@@ -1186,6 +1186,7 @@ POST /v2/workorder/order
 |work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1|必填
 |work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3|必填
 |content|投诉内容|必填
+|msgid|第三方工单号|
 
 访问示例
 
@@ -1280,6 +1281,7 @@ http://sandbox.open.yongche.org/v2/workorder/order
 |work_order_type_id|工单类型ID,对应classify接口中的classify_id，例：1
 |work_order_type_detail_id|工单详情ID,对应classify接口中的detail_list中的ID，例：3
 |content|投诉内容
+|msgid|第三方工单号
 ## 获取工单分类（开发中）<a name="workorder/classify"></a>
 ```
 GET /v2/workorder/classify
