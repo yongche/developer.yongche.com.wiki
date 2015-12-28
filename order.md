@@ -863,7 +863,7 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 |extra_distance_danjia|超公里单价|单位:元/公里|
 |extra_distance_fee|超公里费|单位:元|
 |extra_time|超小时|单位:小时|
-|extra_time_danjia|超公里单价|单位:元/小时|
+|extra_time_danjia|超时长单价|单位:元/小时|
 |extra_time_fee|超小时总费用|单位:元|
 |parking_amount|停车费||
 |highway_amount|高速费||
