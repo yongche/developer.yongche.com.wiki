@@ -50,7 +50,7 @@ __注意这种方式仅限于服务器与服务器之间通讯的场景，不要
 
 使用OAuth2.0调用API接口的方式：
 
-1. 直接使用参数传递参数名为 access_token https://open.yongche.com/v2/price/bj?access_token=abcd
+1. 直接使用参数传递参数名为 access_token https://open.yongche.com/v2/priceNew/bj?access_token=abcd
 
 其它接口参数正常传递即可。
 
