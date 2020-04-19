@@ -480,11 +480,11 @@ POST v2/driver/decisionDriver
 
 输入参数
 
-|名称| 含义|说明|
-----|----|----|----
-|order_id|*订单号||test| 
-|driver_id|*司机id||34| 
-|third_party_coupon|优惠券金额|100|||
+|名称| 含义|说明
+----|----|----
+|order_id|*订单号|test
+|driver_id|*司机id|34
+|third_party_coupon|优惠券金额|100
 
 访问示例 
 
