@@ -569,8 +569,8 @@ GET v2/driver/location
 
 输入参数
 
-|名称| 含义|说明|
-----|----|----|----
+|名称| 含义|说明
+----|----|----
 order_id|*|订单id	200353654
 map_type||1：百度，2：火星 3-谷歌 默认值：1
 	
@@ -596,7 +596,7 @@ http://sandbox.open.yongche.org/v2/driver/location
 
 #### 数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 code|错误码|200：正确返回 400：发生错误
 msg|描述信息|success
@@ -616,9 +616,9 @@ POST v2/receipt/create
 
 输入参数
 
-|名称| 是否必传|说明|
-----|----|----|----
-|order_id||已废弃|test|
+|名称| 是否必传|说明
+----|----|----
+|order_id|已废弃|test
 receipt_title|*|发票抬头	**有限公司
 receipt_content|*|发票内容	打车费
 province||省
@@ -647,7 +647,7 @@ http://sandbox.open.yongche.org/v2/receipt/create
 
 #### 数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 code|错误码|200：正确返回 400：发生错误
 msg|描述信息|success
@@ -666,11 +666,11 @@ DELETE /v2/order/:order_id
 
 输入参数
 
-|名称| 含义|说明|
-----|----|----|----
-|order_id| 订单号||
-|reason_id| 取消理由id|必填|
-|other_reason| 其他理由|非必填|
+|名称| 含义|说明
+----|----|----
+|order_id| 订单号|
+|reason_id| 取消理由id|必填
+|other_reason| 其他理由|非必填
 
 取消原因reason_id说明
 
@@ -703,10 +703,10 @@ http://sandbox.open.yongche.org/v2/order/200312999
 
 #### 数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|info:提示语句; fee:是否收取取消费用，1需收取费用,2无需收费| |
+|result|info:提示语句; fee:是否收取取消费用，1需收取费用,2无需收费|
 
 
 ## 修改订单 <a name='updateOrder'></a>
@@ -721,12 +721,12 @@ PUT /v2/order/:order_id
 
 输入参数
 
-|名称| 含义|说明|
-----|----|----|----
-|passenger_name|乘车人姓名||test 最大长度utf8 30| 
-|passenger_phone|乘车人电话||111111111| 
-|passenger_number|乘车人数||| 
-|coupon_name|优惠券标签|例‘易到百度xxx优惠券’|||
+|名称| 含义|说明
+----|----|----
+|passenger_name|乘车人姓名|test 最大长度utf8 30
+|passenger_phone|乘车人电话|111111111
+|passenger_number|乘车人数| 
+|coupon_name|优惠券标签|例‘易到百度xxx优惠券’
 
 访问示例 
 
@@ -749,10 +749,10 @@ http://sandbox.open.yongche.org/v2/order/200312999
 
 #### 数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|info:错误信息| |
+|result|info:错误信息| 
 
 
 ## 异常订单接口<a name='abnormalOrder'></a>
@@ -767,10 +767,10 @@ POST /v2/order/abnormal/:order_id
 
 输入参数
 
-|名称| 含义| 说明|举例| 
-----|----|----|----| 
-|abnormal_mark|订单异常状态|2： 客户设置的异常|2| 
-|abnormal_msg|异常原因||空驶公里数异常(最大长度utf8 200)| 
+|名称| 含义| 说明|举例
+----|----|----|----
+|abnormal_mark|订单异常状态|2： 客户设置的异常|2
+|abnormal_msg|异常原因||空驶公里数异常(最大长度utf8 200)
 
 访问示例
 
@@ -790,10 +790,10 @@ http://sandbox.open.yongche.org/v2/order/abnormal/200296887
 
 #### 数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|msg|结果信息| 失败了返回错误原因|
+|msg|结果信息| 失败了返回错误原因
 
 
 ## 获得订单计费信息<a name="calculate"></a>
@@ -808,9 +808,9 @@ GET /v2/order/calculate/:order_id
 
 输入参数
 
-|名称| 含义|说明|
+|名称| 含义|说明
 ----|----|----
-|order_id| 订单号||
+|order_id| 订单号|
 
 访问示例
 
@@ -848,45 +848,45 @@ http://sandbox.open.yongche.org/v2/order/calculate/200269157?access_token=***
 
  数据说明
 
-|字段|含义| 说明|
+|字段|含义| 说明
 ----|----|----
 |code|状态| 200：正确返回  400：发生错误
-|result|数组，该订单信息| |
-|time_length|计费时长|单位:小时|
-|actual_time_length|实际行驶时长|单位:秒 注意：不是小时，因为需要精确的时间|
-|kilo_length|实际公里数|单位:公里|
-|fee_per_hour|时租单价|单位:元/小时(时租产品专用)|
-|time_fee|时租总费用|单位:元(时租产品专用)|
-|fee_per_kilo|公里单价|单位:元/公里(时租产品专用)|
-|kilo_fee|公里总费用|单位:元(时租产品专用)|
-|fixed_fee|固定价格产品服务费|单位:元(固定价格产品专用)|
-|extra_distance|超公里数|单位:公里|
-|extra_distance_danjia|超公里单价|单位:元/公里|
-|extra_distance_fee|超公里费|单位:元|
-|extra_time|超小时|单位:小时|
-|extra_time_danjia|超时长单价|单位:元/小时|
-|extra_time_fee|超小时总费用|单位:元|
-|parking_amount|停车费||
-|highway_amount|高速费||
-|airport_service_amount|机场服务费||
-|night_amount|夜间服务费费||
-|kongshi_distance|空驶距离|单位:公里| 
-|kongshi_distance_danjia|空驶单价|单位:元/公里|
-|kongshi_fee|空驶费 ||
-|origin_amount|订单原始金额||
-|coupon_facevalue|优惠金额||
-|order_amount|应付金额||
-|deposit|已付金额|已废弃|
-|pay_amount|未付金额|已废弃|
-|adjust_fee|调整金额|取值可以为正，也可为负|
-|other_fee|其他费用金额||
-|other_fee_msg|其他费用描述||
-|actual_board_time|实际开始时间|2014-01-02 23:50:34|
-|actual_off_time|实际结束时间|2014-01-03 00:58:24|
-|actual_car_type|车辆品牌|GL8|
-|time_length_minute|实际计费分钟|（单位：分钟）新增|
-|extra_time_minute|实际超出分钟|（单位：分钟）新增|
-|fee_per_minute|分钟单价|（单位：元）新增|
+|result|数组，该订单信息| 
+|time_length|计费时长|单位:小时
+|actual_time_length|实际行驶时长|单位:秒 注意：不是小时，因为需要精确的时间
+|kilo_length|实际公里数|单位:公里
+|fee_per_hour|时租单价|单位:元/小时(时租产品专用)
+|time_fee|时租总费用|单位:元(时租产品专用)
+|fee_per_kilo|公里单价|单位:元/公里(时租产品专用)
+|kilo_fee|公里总费用|单位:元(时租产品专用)
+|fixed_fee|固定价格产品服务费|单位:元(固定价格产品专用)
+|extra_distance|超公里数|单位:公里
+|extra_distance_danjia|超公里单价|单位:元/公里
+|extra_distance_fee|超公里费|单位:元
+|extra_time|超小时|单位:小时
+|extra_time_danjia|超时长单价|单位:元/小时
+|extra_time_fee|超小时总费用|单位:元
+|parking_amount|停车费|
+|highway_amount|高速费|
+|airport_service_amount|机场服务费|
+|night_amount|夜间服务费费|
+|kongshi_distance|空驶距离|单位:公里
+|kongshi_distance_danjia|空驶单价|单位:元/公里
+|kongshi_fee|空驶费 |
+|origin_amount|订单原始金额|
+|coupon_facevalue|优惠金额|
+|order_amount|应付金额|
+|deposit|已付金额|已废弃
+|pay_amount|未付金额|已废弃
+|adjust_fee|调整金额|取值可以为正，也可为负
+|other_fee|其他费用金额|
+|other_fee_msg|其他费用描述|
+|actual_board_time|实际开始时间|2014-01-02 23:50:34
+|actual_off_time|实际结束时间|2014-01-03 00:58:24
+|actual_car_type|车辆品牌|GL8
+|time_length_minute|实际计费分钟|（单位：分钟）新增
+|extra_time_minute|实际超出分钟|（单位：分钟）新增
+|fee_per_minute|分钟单价|（单位：元）新增
 
 ####  第二种情况：订单已经取消
 
