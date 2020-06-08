@@ -37,6 +37,11 @@ GET /v2/order
 |status| 订单状态| 默认全部 |
 |page| 页数| 默认第一页|
 |limit| 每页条数| 默认每页10条，最多20条|
+|map_type|	坐标类型	1：百度，2：火星 3-谷歌 |默认值：1|
+|passenger_phone|乘车人手机号||
+|time_type |0-start_time 1-end_time||
+|start_time|开始时间||
+|end_time|结束时间||
 
 订单状态说明
 
